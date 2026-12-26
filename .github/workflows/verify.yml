@@ -23,3 +23,5 @@ jobs:
         run: python -B hosted-replay-result/verify.py
       - name: Replay tame-seed and explicit class-budget finite arithmetic
         run: python -B tame-seed-class-budget/verify.py
+      - name: Replay explicit relation-rank seed and independent exact controls
+        run: python -B explicit-relation-rank/verify.py

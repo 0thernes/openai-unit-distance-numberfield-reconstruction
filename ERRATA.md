@@ -11,3 +11,7 @@ Workflow validation correction: push run 51883375307 at commit 9aaf36de0b39704ae
 ## v0.4.0 development boundary
 
 The new own tame-inertia and explicit class-budget packet strengthens a mathematical interface in the original May source. It does not replace or disprove the earlier conductor-discriminant proof. Its conditional finite C0 tables are not numerical Shafarevich estimates; the cited classical field and profinite tower inputs remain. The distinct external Yu replay receipt is preserved byte-for-byte. No new DOI/SWHID is claimed or requested at this development stage.
+
+## v0.4.1 relation-rank refinement
+
+The v0.4 statement that its numerical resource choices were conditional on unspecified C0 was accurate at that checkpoint. The new classical source specialization supplies C0=2 sufficient for the actual totally real cubic everywhere-unramified pro-3 case. This is not the actual relation rank or deficiency, and the old tables remain historical. The selected split-prime list and actual Q remain existential; no numerical exponent or new Lean verification is claimed.

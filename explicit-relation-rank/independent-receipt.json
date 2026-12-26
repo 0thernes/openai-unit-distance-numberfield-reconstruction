@@ -1,0 +1,46 @@
+{
+  "earlier_strict_failed": 156,
+  "explicit_seed_sha256_decimal": "e765e445eb9cabf5596fe4844553026d646b7eada9389966dd014e566401c1f7",
+  "first_crossings_minimum_class_t": {
+    "alt13": [
+      168,
+      2293,
+      167,
+      2138
+    ],
+    "source100": [
+      1791,
+      33703,
+      1790,
+      32040
+    ],
+    "strict": [
+      157,
+      2137,
+      156,
+      1975
+    ],
+    "weak": [
+      157,
+      2137,
+      156,
+      1975
+    ]
+  },
+  "gamma_lower": "26/99",
+  "generator_range": [
+    156,
+    1865
+  ],
+  "minimum_class_t_search_seeds": 1791,
+  "primary_replay": "exact including both citation PDF hashes",
+  "radius": 16,
+  "ratio_gt_23_over_10": true,
+  "scope": "Classical external theorem application + explicit arithmetic. No actual E/class group/split-prime Q computation or numerical exponent.",
+  "sieve_primes": 1791,
+  "source_manifest_members": [
+    7,
+    9
+  ],
+  "strict_GS_all_d_controls": 1710
+}

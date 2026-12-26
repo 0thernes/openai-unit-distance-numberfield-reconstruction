@@ -1,0 +1,20 @@
+{
+  "HMR_DOI": "https://doi.org/10.5802/aif.3677",
+  "Mayer_DOI": "https://doi.org/10.1515/tmmp-2015-0040",
+  "author_preprint_pins": [
+    {
+      "sha256": "04ffe44e7e094ed45c05d9ecdad52621434881bb48115c940395c70585c4e305",
+      "url": "https://arxiv.org/pdf/2103.09508v1"
+    },
+    {
+      "sha256": "ce482ca936963acd6bb7bd7c5741f05a29163fe4d51660c42b9c0ed2921a502e",
+      "url": "https://arxiv.org/pdf/1510.00565v1"
+    }
+  ],
+  "official_may20": {
+    "anchors": "Props3.3\u20133.8, A.8\u2013A.13, Remark3.9",
+    "sha256": "62b5de8cacdfbc0f13ae1940aa81659cd233e6945b936612fbeab0ab8ab3d383",
+    "url": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf"
+  },
+  "scope": "Exact original author-preprint PDF byte pins; official journal HMR theorem independently checked. Portable math replay does not fetch external PDFs."
+}

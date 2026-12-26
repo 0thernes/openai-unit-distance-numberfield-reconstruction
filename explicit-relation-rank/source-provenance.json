@@ -1,0 +1,24 @@
+{
+  "independent": {
+    "manifest_sha256": "c37e63a4abe079e3028e1f70a1087a7621773258a5221bbb44be3dd051e4d168",
+    "members": {
+      "README.md": "e9b1c103730d9a0cbab231d32f56ef16c1338cdde8767f07e8f63bf152b23de3",
+      "result.json": "a471d91be7818cc256b0e08071c8f953c50b91d0e30c801af761486c1cb46d55",
+      "review.py": "3677928edea361ce6d8fd68f668a7beb8e0df17ed74fd8c42de517f61d2f9167"
+    }
+  },
+  "previous_tame_class_budget": "725c0b27239ad75ea520e834d1df36fe1a16820ebf5d379217ea2e83a0ccfa96",
+  "primary": {
+    "manifest_sha256": "57c5a86b960f9f8036dd858d59dd11c824be82259b136d16554f7967e340e41e",
+    "members": {
+      "README.md": "bddb8a864c6ef025de428756ea02bdfede4556966952bcd3c5de527e3d1fc098",
+      "paper.pdf": "6f2c0e37256c680387972066876ef706ab7896d71f764e1b3d8cbdcdb3ffb0c6",
+      "paper.tex": "74d129c9e0314bd42c20cf53e3a4018ec6b514f0554463d3576ca3c94220f964",
+      "result.json": "b7a90ed67e138b8a1fca7a378487b333c09c34b55666d9cfa866918882fb5f27",
+      "review-contact.png": "1e27e097c5e0366d6e9973106d7a944ff6cb29bcc3fe6bf39570e278b1749a65",
+      "tex.log": "f1bccc68cef9f49548588bb57a754f1ae83027c32097734311490a50c7e46039",
+      "verify.py": "851967f2e663a8c7891ad949831c14237ee0882a7487ced2fae34a2eaa791e67"
+    }
+  },
+  "scope": "Classical relation-rank application, exact sufficient finite seed. External theorem texts cited, not redistributed; original exact citation byte hashes independently verified. No new Lean proof or actual E/class group/Q computed."
+}

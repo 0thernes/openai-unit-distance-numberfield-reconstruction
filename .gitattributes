@@ -1,2 +1,4 @@
 * text=auto eol=lf
 *.pdf binary
+# Preserve exact reviewed relation-rank proof and evidence.
+explicit-relation-rank/** -text

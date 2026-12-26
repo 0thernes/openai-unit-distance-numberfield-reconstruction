@@ -1,0 +1,97 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=0.85in}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\title[Explicit May20 relation rank]{An explicit relation-rank budget for the May 20 planar unit-distance field construction}
+\author{Alexander Stephen Donahue}
+\address{Independent Researcher, Spokane, Washington, USA}
+\thanks{ORCID 0009-0006-8168-9648. AI-assisted proof reconstruction and integer audit.}
+\subjclass[2020]{11R29,11R37,52C10,03B35}
+\date{26 December 2026}
+\begin{document}
+\begin{abstract}
+We specialize the classical Shafarevich--Koch relation-rank estimate to the actual totally real cyclic cubic base of the May 20 construction. The previously unspecified constant can be taken to be two. Combined with the earlier explicit tame seed and class-number bound, this gives a concrete seed of 157 auxiliary primes and a fixed budget of 1975 completely split primes, with a strict Golod--Shafarevich margin. The split primes exist by the original Chebotarev argument; their numerical identities and the resulting numerical geometric exponent are not claimed. This is an analytical application of classical theorems, not a new formal proof of them.
+\end{abstract}
+\maketitle
+
+\section{Exact external theorem and convention}
+The original manuscript \cite{source}, Proposition 3.5 on p.~11 and A.10 on p.~16, assumes a totally real cubic field $F$ and
+\[
+ G=\operatorname{Gal}(F^{\mathrm{ur},3}/F),
+ \qquad r(G)\le d(G)+C_0
+\]
+with an unspecified absolute constant. Here $d$ is the least number of topological generators, $r$ the least number of relations in a continuous pro-$3$ presentation. The maximal extension is everywhere unramified, not merely unramified outside the primes over three.
+
+Hajir, Maire and Ramakrishna \cite{hmr}, introduction (preprint pp.~1--2), define exactly the maximal everywhere-unramified pro-$p$ group. Their statement of the established Shafarevich--Koch estimate, in the convention $r-d$ for deficiency, gives
+\[
+ 0\le r(G)-d(G)
+ \le \dim_{\mathbf F_p}(\mathcal O_F^\times/
+ (\mathcal O_F^\times)^p).
+\]
+The right-hand side is $r_1+r_2-1+\delta_p$, where $\delta_p=1$ if $F$ contains a primitive $p$th root of unity and zero otherwise. Their definitions identify $d$ and $r$ with the dimensions of continuous cohomology $H^1(G,\mathbf F_p)$ and $H^2(G,\mathbf F_p)$, respectively, in the same pro-$p$ convention. The corrected historical Shafarevich formulation in Mayer \cite{mayer}, Theorem 5.1 with empty prescribed ramification set, gives the same bound. Mayer identifies a missing unit-rank term in the historical printing; it is not legitimate to set $C_0=0$ from that misprint.
+
+\begin{theorem}
+For the May 20 totally real cubic base and $p=3$, one may take $C_0=2$.
+\end{theorem}
+\begin{proof}
+Dirichlet's unit theorem gives $\mathcal O_F^\times\cong\{\pm1\}\times\mathbb Z^2$, since the signature is $(3,0)$ and any real root of unity is $\pm1$. Cubing is an automorphism of $\{\pm1\}$, and the free factor modulo cubes has dimension two. No primitive cube root lies in $F$. The cited inequality applies to the whole maximal everywhere-unramified pro-$3$ group and gives $r(G)\le d(G)+2$. Its maximal abelian quotient is the finite $3$-class group by class field theory, so $d$ is finite and the bound also establishes finite relation rank.
+
+A real place could become complex only with decomposition group of order two; this is impossible in every finite $3$-group quotient. Thus for this odd prime the archimedean convention causes no ambiguity. The ramification set is empty, so no local terms for primes above three enter this version of the estimate. Substituting a group permitting ramification above three, or one already over a higher-degree layer with a different unit rank, would change the hypotheses. The assertion is an upper bound, not a claim that the actual deficiency equals two.
+\end{proof}
+
+\section{Explicit finite seed and exact strict margins}
+Let $R_0$ be the product of the first $\ell$ rational primes congruent to one modulo three. Use the previously proved tame seed \cite{own}: the kernel of the sum on the CRT cubic compositum yields $F$ with discriminant $R_0^2$, and its unramified elementary abelian quotient yields $d\ge d_0:=\ell-1$. The independent class-number proof there gives $h(K)\le (4\operatorname{rd}(K)/3)^{[K:\mathbb Q]}$; after adjoining $i$, use the proposed uniform class bound
+\[
+ h(F_j(i))\le H^{[F_j:\mathbb Q]},\qquad H=(64/9)R_0^{4/3}.
+\]
+The Frattini-killing construction of Prop.~3.8 adds at most $3t$ relations while preserving generator rank. For $d_0\ge2$ a sufficient strict margin is therefore
+\[
+ 4(d_0+2+3t)<d_0^2.
+\]
+Indeed $d^2-4d$ is nondecreasing for $d\ge2$, so this implies $4r(\overline G)<d^2$ for the quotient $\overline G$. The original Prop.~3.4 (the strict finite-group inequality $4r>d^2$) would even permit equality on the sufficient side; we retain strict slack.
+
+For a fixed $d_0$ the largest integer $t$ allowed by the strict sufficient inequality is
+\[
+ t_{\max}=\left\lfloor\frac{d_0^2-4d_0-9}{12}\right\rfloor.
+\]
+Positivity of $\gamma=t\log2-\log H$ is an exact integer gate:
+\[
+ 729\,2^{3t}>262144 R_0^4 .
+\]
+Testing every earlier initial-prime seed and this maximal admissible $t$ proves the first crossing within this specified budget architecture:
+\[
+ \ell=157,\quad r_\ell=2137,\quad d_0=156,\quad t=1975 .
+\]
+The relation upper bound at $d_0$ is $156+2+3(1975)=6083$, strictly below $156^2/4=6084$. This is a unit relation margin, equivalently four units in the integer-scaled test. The class gate fails at $t=1974$ for this seed. The same first seed works even if equality in the sufficient relation test is allowed. The original source choice $t=\lfloor d_0^2/100\rfloor$ instead first crosses at $\ell=1791$, $r_\ell=33703$, $t=32041$ with the stated class bound. All these minima are within this initial-prime seed family and these sufficient estimates only; they are not minimal fields or minimal possible split-prime budgets.
+
+The exact verifier also checks
+\[
+ \frac{729\,2^{3t}}{262144R_0^4}>\frac{23}{10}.
+\]
+Using $\log x\ge2(x-1)/(x+1)$ for $x\ge1$ (differentiate the difference, whose derivative is $(x-1)^2/(x(x+1)^2)$), we get $\gamma>26/99>1/4$. The overlap estimate in \cite{own} gives $\log\rho_R\ge-2/R$ for $R\ge1$. The fixed disc radius $R=16$ therefore satisfies $\log\rho_R\ge-1/8>-\gamma/2$, independently of the as-yet unspecified split primes.
+
+\section{Finite Frobenius field and what is not numerical}
+The Frobenius field in Prop.~3.6 is $E=F^{\mathrm{ur},3,\Phi(G)}$, the fixed field of the Frattini subgroup. It is finite with $[E:F]=3^d$. We may even bound its degree before finding the class group. For the real cubic $F$, its exact Minkowski ideal norm bound is $X=(3!/3^3)R_0=2R_0/9$. The previous tuple count gives $h(F)\le2^3X^2=32R_0^2/81$. Since $3^d\le h(F)$, exact comparison with powers of three at the chosen seed gives
+\[
+ 156\le d\le1865,\qquad
+ [E:\mathbb Q]\le3^{1866}.
+\]
+Since $F/\mathbb Q$ is Galois, the maximal unramified pro-$3$ field is stable under each automorphism over $\mathbb Q$ (extend the automorphism to the algebraic closure). The Frattini subgroup is characteristic, hence $E/\mathbb Q$ is Galois. The field $E$ is totally real, so $E(i)$ is its Galois compositum with the quadratic field and has degree $2[E:\mathbb Q]\le2\cdot3^{1866}$; in this source-specific case it is already normal.
+
+Chebotarev, as invoked in the original Prop.~3.6, supplies any prescribed finite number of distinct rational primes splitting completely in $E(i)$, excluding $3R_0$. Thus there exist exactly the required choice of $1975$ distinct primes, fixed before varying $j$; one can take the first such primes in the natural ordering. Each splits in $F$ and has three primes above it, with Frobenius trivial in $G/\Phi(G)$; each is also one modulo four. Killing their closed normal Frobenius representatives yields the infinite quotient by the strict margin above, preserving $d$. Taking successively smaller open normal subgroups gives nested finite Galois everywhere-unramified layers of unbounded degree. The class and root-discriminant estimates in \cite{own} apply uniformly to them. No explicit class-group computation, defining polynomial for $E$, or actual numerical list of these completely split primes has been produced here.
+
+If $Q$ is their product, the original geometric transfer (Remark 3.9) uses $D=Q^2$, $B=2\log(4RD)$ and $\delta=\gamma/(4B)$. With $R=16$ our strict bound gives
+\[
+ \delta>\frac{1}{32\log(64Q^2)}>0 .
+\]
+This is a genuine existential positive exponent via the source theorem, but is not a numerical exponent in the absence of $Q$. In particular, the auxiliary seed product $R_0$ must not be substituted for the selected split-prime product $Q$. No new unit-distance record or independent end-to-end Lean proof follows. All imported number-field and pro-$p$ theorems are identified as classical, not kernel-replayed by this packet.
+
+\begin{thebibliography}{9}
+\bibitem{source} OpenAI, \emph{Planar Point Sets with Many Unit Distances}, 20 May 2026, Props.~3.3--3.8, A.8--A.13 and Remark 3.9. \url{https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf}.
+\bibitem{hmr} F. Hajir, C. Maire and R. Ramakrishna, \emph{Deficiency of $p$-class tower groups and Minkowski units}, Ann. Inst. Fourier 75 (2025), 1415--1462, \href{https://doi.org/10.5802/aif.3677}{doi:10.5802/aif.3677}; authors' \href{https://arxiv.org/abs/2103.09508v1}{preprint v1}, pp.~1--2.
+\bibitem{mayer} D. C. Mayer, \emph{New number fields with known $p$-class tower}, Tatra Mt. Math. Publ. 64 (2015), 21--57, \href{https://doi.org/10.1515/tmmp-2015-0040}{doi:10.1515/tmmp-2015-0040}; authors' \href{https://arxiv.org/abs/1510.00565v1}{preprint v1}, Theorem 5.1.
+\bibitem{own} A. S. Donahue, \emph{Tame inertia, an explicit class-number bound, and exact field-budget gates in the May 2026 unit-distance construction}, independent reconstruction, 26 December 2026.
+\end{thebibliography}
+\end{document}

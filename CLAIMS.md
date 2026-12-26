@@ -22,3 +22,14 @@ No independent mathematical validation of the imported universal critical-line p
 | Actual Mathlib import interface inventory | 16 file hashes and 21 declaration anchors at immutable tree; no new elaboration, no 4.35/4.36 compatibility claim. |
 
 See [scoped proof and receipts](tame-seed-class-budget/README.md). Earlier claim-ledger entries and external replay remain historical and unmodified. No DOI/SWHID assigned to the candidate.
+
+## v0.4.1 additive reviewed relation-rank development
+
+| Claim | Evidence and scope |
+|---|---|
+| C0=2 sufficient for actual totally real cubic everywhere-unramified pro-3 group | Classical Shafarevich–Koch unit bound, primary HMR DOI10.5802/aif.3677 and corrected Mayer Theorem5.1; not actual equality or independent proof of imported theorem. |
+| Initial-prime seed ell157, t1975, strict 6083<6084 | Exact class/GS arithmetic and independent sieve with minimum-class-t crossing, strict sufficient architecture only. |
+| d<=1865 and E(i) degree<=2*3^1866 | Exact class bound and classical Frattini/normality, no actual class group/E definition or prime list. |
+| Positive delta>1/[32 ln(64Q²)] | Source-specific sequence theorem with Chebotarev-selected Q existential; not numerical or all-N. No new Lean or record. |
+
+See [exact proof, source pins and review](explicit-relation-rank/README.md). All former evidence preserved; no new DOI.

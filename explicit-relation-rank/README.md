@@ -1,0 +1,7 @@
+# Explicit classical relation-rank budget (v0.4.1 development)
+
+The previous conditional numerical Shafarevich constant is supplied by classical Shafarevich–Koch: for the actual everywhere-unramified pro-3 group over a totally real cyclic cubic field, C0=2 suffices because the unit quotient modulo cubes has rank two. This is an upper bound, not the actual deficiency. See the [mathematical paper](paper.pdf), [TeX](paper.tex), [independent review](INDEPENDENT-REVIEW.md), [primary source pins](source-pins.json) and portable exact controls.
+
+Within the specified initial-prime and strict sufficient GS budget family, the first feasible seed uses ell=157, last prime2137, d0=156 and t=1975. Strict relation margin 6083<6084 at d0; monotonic for actual d>=d0. Exact class gate, gamma>26/99, radius16, rank d≤1865, finite Frattini field degree and Galois normality follow. Chebotarev proves existence of the selected 1975 split primes, not their explicit list or Q; no actual class group/E polynomial/Q computed. The conditional lower expression delta>1/[32 ln(64 Q²)] gives existential positive sequence exponent, **not numeric delta, all-N, or a new unit-distance record**. Original May20 proof and classical inputs remain externally attributed.
+
+Original and independent source/math receipts are hash-bound. Portable verifier reproduces arithmetic subsets, two author-preprint exact original hashes are separately preserved; no external PDF copied or fetched by ordinary CI. No new Lean. Prior v0.4 tame/class-number and external Yu hosted sequence receipts are unchanged.
