@@ -1,0 +1,4694 @@
+[
+  {
+    "D": 5,
+    "q": 5,
+    "cardinality": 12,
+    "cutoff_a": 4,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 2,
+        "collisions": 7,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 3,
+        "collisions": 7,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 7,
+        "collisions": 3,
+        "modular_AP_count": 32,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 18,
+        "collisions": 3,
+        "modular_AP_count": 32,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 57,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            5,
+            90,
+            50
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 68,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            5,
+            90,
+            50
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 182,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 443,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 5,
+    "q": 13,
+    "cardinality": 12,
+    "cutoff_a": 3,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 5,
+        "collisions": 0,
+        "modular_AP_count": 120,
+        "integer_AP_count": 60,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 8,
+        "collisions": 0,
+        "modular_AP_count": 120,
+        "integer_AP_count": 60,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 70,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            37,
+            157,
+            108
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 99,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            37,
+            157,
+            108
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 1958,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 5,
+    "q": 17,
+    "cardinality": 12,
+    "cutoff_a": 3,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 4,
+        "collisions": 0,
+        "modular_AP_count": 88,
+        "integer_AP_count": 40,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 13,
+        "collisions": 0,
+        "modular_AP_count": 88,
+        "integer_AP_count": 40,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 38,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 251,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 2928,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 1985,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 13,
+    "q": 5,
+    "cardinality": 12,
+    "cutoff_a": 5,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 2,
+        "collisions": 8,
+        "modular_AP_count": 8,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 3,
+        "collisions": 8,
+        "modular_AP_count": 8,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 7,
+        "collisions": 0,
+        "modular_AP_count": 48,
+        "integer_AP_count": 28,
+        "example": [
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 18,
+        "collisions": 0,
+        "modular_AP_count": 48,
+        "integer_AP_count": 28,
+        "example": [
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 57,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            23,
+            47,
+            71
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 68,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            23,
+            47,
+            71
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 182,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            273,
+            297,
+            321
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 443,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            273,
+            297,
+            321
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 2057,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 1068,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 13,
+    "q": 13,
+    "cardinality": 12,
+    "cutoff_a": 4,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 5,
+        "collisions": 7,
+        "modular_AP_count": 4,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            2,
+            0,
+            11
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 8,
+        "collisions": 7,
+        "modular_AP_count": 4,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            2,
+            0,
+            11
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 70,
+        "collisions": 3,
+        "modular_AP_count": 8,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            10,
+            0,
+            159
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 99,
+        "collisions": 3,
+        "modular_AP_count": 8,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            10,
+            0,
+            159
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 1958,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 28322,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 13,
+    "q": 17,
+    "cardinality": 12,
+    "cutoff_a": 3,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 4,
+        "collisions": 4,
+        "modular_AP_count": 16,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            1,
+            8,
+            15
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 13,
+        "collisions": 4,
+        "modular_AP_count": 16,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            1,
+            8,
+            15
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 38,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 251,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 2928,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 1985,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 25,
+    "q": 5,
+    "cardinality": 20,
+    "cutoff_a": 6,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 2,
+        "collisions": 15,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 3,
+        "collisions": 15,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 7,
+        "collisions": 11,
+        "modular_AP_count": 32,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 18,
+        "collisions": 11,
+        "modular_AP_count": 32,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 57,
+        "collisions": 7,
+        "modular_AP_count": 36,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            25,
+            50
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 68,
+        "collisions": 7,
+        "modular_AP_count": 36,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            25,
+            50
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 182,
+        "collisions": 3,
+        "modular_AP_count": 40,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            125,
+            250
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 443,
+        "collisions": 3,
+        "modular_AP_count": 40,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            125,
+            250
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 2057,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            375,
+            500,
+            625
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 1068,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            375,
+            500,
+            625
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 14557,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 1068,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 25,
+    "q": 13,
+    "cardinality": 20,
+    "cutoff_a": 4,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 5,
+        "collisions": 8,
+        "modular_AP_count": 120,
+        "integer_AP_count": 60,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 8,
+        "collisions": 8,
+        "modular_AP_count": 120,
+        "integer_AP_count": 60,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 70,
+        "collisions": 0,
+        "modular_AP_count": 48,
+        "integer_AP_count": 28,
+        "example": [
+          [
+            3,
+            33,
+            63
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 99,
+        "collisions": 0,
+        "modular_AP_count": 48,
+        "integer_AP_count": 28,
+        "example": [
+          [
+            3,
+            33,
+            63
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 1958,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 28322,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 25,
+    "q": 17,
+    "cardinality": 20,
+    "cutoff_a": 4,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 4,
+        "collisions": 4,
+        "modular_AP_count": 224,
+        "integer_AP_count": 112,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 13,
+        "collisions": 4,
+        "modular_AP_count": 224,
+        "integer_AP_count": 112,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 38,
+        "collisions": 0,
+        "modular_AP_count": 32,
+        "integer_AP_count": 16,
+        "example": [
+          [
+            1,
+            206,
+            122
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 251,
+        "collisions": 0,
+        "modular_AP_count": 32,
+        "integer_AP_count": 16,
+        "example": [
+          [
+            1,
+            206,
+            122
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 2928,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 1985,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 27493,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 56028,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 65,
+    "q": 5,
+    "cardinality": 36,
+    "cutoff_a": 7,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 2,
+        "collisions": 31,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 3,
+        "collisions": 31,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 7,
+        "collisions": 19,
+        "modular_AP_count": 176,
+        "integer_AP_count": 72,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 18,
+        "collisions": 19,
+        "modular_AP_count": 176,
+        "integer_AP_count": 72,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 57,
+        "collisions": 8,
+        "modular_AP_count": 208,
+        "integer_AP_count": 100,
+        "example": [
+          [
+            3,
+            34,
+            65
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 68,
+        "collisions": 8,
+        "modular_AP_count": 208,
+        "integer_AP_count": 100,
+        "example": [
+          [
+            3,
+            34,
+            65
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 182,
+        "collisions": 0,
+        "modular_AP_count": 128,
+        "integer_AP_count": 100,
+        "example": [
+          [
+            45,
+            200,
+            355
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 443,
+        "collisions": 0,
+        "modular_AP_count": 128,
+        "integer_AP_count": 100,
+        "example": [
+          [
+            45,
+            200,
+            355
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 2057,
+        "collisions": 0,
+        "modular_AP_count": 40,
+        "integer_AP_count": 36,
+        "example": [
+          [
+            400,
+            925,
+            1450
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 1068,
+        "collisions": 0,
+        "modular_AP_count": 40,
+        "integer_AP_count": 36,
+        "example": [
+          [
+            400,
+            925,
+            1450
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 14557,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            1400,
+            2725,
+            4050
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 1068,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            1400,
+            2725,
+            4050
+          ]
+        ]
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 45807,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 32318,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 65,
+    "q": 13,
+    "cardinality": 36,
+    "cutoff_a": 5,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 5,
+        "collisions": 23,
+        "modular_AP_count": 156,
+        "integer_AP_count": 72,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 8,
+        "collisions": 23,
+        "modular_AP_count": 156,
+        "integer_AP_count": 72,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 70,
+        "collisions": 11,
+        "modular_AP_count": 200,
+        "integer_AP_count": 88,
+        "example": [
+          [
+            0,
+            13,
+            26
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 99,
+        "collisions": 11,
+        "modular_AP_count": 200,
+        "integer_AP_count": 88,
+        "example": [
+          [
+            0,
+            13,
+            26
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 152,
+        "integer_AP_count": 76,
+        "example": [
+          [
+            65,
+            793,
+            1521
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 1958,
+        "collisions": 0,
+        "modular_AP_count": 152,
+        "integer_AP_count": 76,
+        "example": [
+          [
+            65,
+            793,
+            1521
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            3887,
+            5915,
+            7943
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 28322,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            3887,
+            5915,
+            7943
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 143044,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 228249,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 65,
+    "q": 17,
+    "cardinality": 36,
+    "cutoff_a": 4,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 4,
+        "collisions": 20,
+        "modular_AP_count": 224,
+        "integer_AP_count": 112,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 13,
+        "collisions": 20,
+        "modular_AP_count": 224,
+        "integer_AP_count": 112,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 38,
+        "collisions": 0,
+        "modular_AP_count": 88,
+        "integer_AP_count": 36,
+        "example": [
+          [
+            7,
+            15,
+            23
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 251,
+        "collisions": 0,
+        "modular_AP_count": 88,
+        "integer_AP_count": 36,
+        "example": [
+          [
+            7,
+            15,
+            23
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 2928,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 1985,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 27493,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 56028,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 85,
+    "q": 5,
+    "cardinality": 36,
+    "cutoff_a": 8,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 2,
+        "collisions": 31,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 3,
+        "collisions": 31,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 7,
+        "collisions": 19,
+        "modular_AP_count": 184,
+        "integer_AP_count": 68,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 18,
+        "collisions": 19,
+        "modular_AP_count": 184,
+        "integer_AP_count": 68,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 57,
+        "collisions": 8,
+        "modular_AP_count": 216,
+        "integer_AP_count": 124,
+        "example": [
+          [
+            4,
+            20,
+            36
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 68,
+        "collisions": 8,
+        "modular_AP_count": 216,
+        "integer_AP_count": 124,
+        "example": [
+          [
+            4,
+            20,
+            36
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 182,
+        "collisions": 0,
+        "modular_AP_count": 144,
+        "integer_AP_count": 76,
+        "example": [
+          [
+            25,
+            85,
+            145
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 443,
+        "collisions": 0,
+        "modular_AP_count": 144,
+        "integer_AP_count": 76,
+        "example": [
+          [
+            25,
+            85,
+            145
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 2057,
+        "collisions": 0,
+        "modular_AP_count": 32,
+        "integer_AP_count": 20,
+        "example": [
+          [
+            85,
+            871,
+            1657
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 1068,
+        "collisions": 0,
+        "modular_AP_count": 32,
+        "integer_AP_count": 20,
+        "example": [
+          [
+            85,
+            871,
+            1657
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 14557,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            2015,
+            11545,
+            5450
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 1068,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            2015,
+            11545,
+            5450
+          ]
+        ]
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 45807,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 32318,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 8,
+        "modulus": 390625,
+        "root": 280182,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 8,
+        "modulus": 390625,
+        "root": 110443,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 85,
+    "q": 13,
+    "cardinality": 36,
+    "cutoff_a": 5,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 5,
+        "collisions": 24,
+        "modular_AP_count": 120,
+        "integer_AP_count": 60,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 8,
+        "collisions": 24,
+        "modular_AP_count": 120,
+        "integer_AP_count": 60,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 70,
+        "collisions": 0,
+        "modular_AP_count": 272,
+        "integer_AP_count": 144,
+        "example": [
+          [
+            2,
+            47,
+            92
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 99,
+        "collisions": 0,
+        "modular_AP_count": 272,
+        "integer_AP_count": 144,
+        "example": [
+          [
+            2,
+            47,
+            92
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 24,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            85,
+            1808,
+            1334
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 1958,
+        "collisions": 0,
+        "modular_AP_count": 24,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            85,
+            1808,
+            1334
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 28322,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 143044,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 228249,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 85,
+    "q": 17,
+    "cardinality": 36,
+    "cutoff_a": 5,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 4,
+        "collisions": 23,
+        "modular_AP_count": 116,
+        "integer_AP_count": 48,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 13,
+        "collisions": 23,
+        "modular_AP_count": 116,
+        "integer_AP_count": 48,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 38,
+        "collisions": 11,
+        "modular_AP_count": 128,
+        "integer_AP_count": 48,
+        "example": [
+          [
+            0,
+            17,
+            34
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 251,
+        "collisions": 11,
+        "modular_AP_count": 128,
+        "integer_AP_count": 48,
+        "example": [
+          [
+            0,
+            17,
+            34
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 2928,
+        "collisions": 0,
+        "modular_AP_count": 88,
+        "integer_AP_count": 40,
+        "example": [
+          [
+            289,
+            578,
+            867
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 1985,
+        "collisions": 0,
+        "modular_AP_count": 88,
+        "integer_AP_count": 40,
+        "example": [
+          [
+            289,
+            578,
+            867
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 27493,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 56028,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 1419857,
+        "root": 1029745,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 1419857,
+        "root": 390112,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 125,
+    "q": 5,
+    "cardinality": 28,
+    "cutoff_a": 8,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 2,
+        "collisions": 23,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 3,
+        "collisions": 23,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 7,
+        "collisions": 19,
+        "modular_AP_count": 32,
+        "integer_AP_count": 16,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 18,
+        "collisions": 19,
+        "modular_AP_count": 32,
+        "integer_AP_count": 16,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 57,
+        "collisions": 15,
+        "modular_AP_count": 36,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            25,
+            50
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 68,
+        "collisions": 15,
+        "modular_AP_count": 36,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            25,
+            50
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 182,
+        "collisions": 11,
+        "modular_AP_count": 40,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            125,
+            250
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 443,
+        "collisions": 11,
+        "modular_AP_count": 40,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            125,
+            250
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 2057,
+        "collisions": 7,
+        "modular_AP_count": 44,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            625,
+            1250
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 1068,
+        "collisions": 7,
+        "modular_AP_count": 44,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            625,
+            1250
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 14557,
+        "collisions": 3,
+        "modular_AP_count": 48,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            3125,
+            6250
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 1068,
+        "collisions": 3,
+        "modular_AP_count": 48,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            3125,
+            6250
+          ]
+        ]
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 45807,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            15625,
+            28125,
+            40625
+          ]
+        ]
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 32318,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            15625,
+            28125,
+            40625
+          ]
+        ]
+      },
+      {
+        "a": 8,
+        "modulus": 390625,
+        "root": 280182,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 8,
+        "modulus": 390625,
+        "root": 110443,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 125,
+    "q": 13,
+    "cardinality": 28,
+    "cutoff_a": 5,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 5,
+        "collisions": 16,
+        "modular_AP_count": 120,
+        "integer_AP_count": 60,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 8,
+        "collisions": 16,
+        "modular_AP_count": 120,
+        "integer_AP_count": 60,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 70,
+        "collisions": 0,
+        "modular_AP_count": 144,
+        "integer_AP_count": 84,
+        "example": [
+          [
+            4,
+            44,
+            84
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 99,
+        "collisions": 0,
+        "modular_AP_count": 144,
+        "integer_AP_count": 84,
+        "example": [
+          [
+            4,
+            44,
+            84
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 1958,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 28322,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 143044,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 228249,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 125,
+    "q": 17,
+    "cardinality": 28,
+    "cutoff_a": 5,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 4,
+        "collisions": 12,
+        "modular_AP_count": 224,
+        "integer_AP_count": 112,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 13,
+        "collisions": 12,
+        "modular_AP_count": 224,
+        "integer_AP_count": 112,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 38,
+        "collisions": 0,
+        "modular_AP_count": 64,
+        "integer_AP_count": 20,
+        "example": [
+          [
+            5,
+            163,
+            32
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 251,
+        "collisions": 0,
+        "modular_AP_count": 64,
+        "integer_AP_count": 20,
+        "example": [
+          [
+            5,
+            163,
+            32
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 2928,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 1985,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 27493,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 56028,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 1419857,
+        "root": 1029745,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 1419857,
+        "root": 390112,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 169,
+    "q": 5,
+    "cardinality": 20,
+    "cutoff_a": 9,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 2,
+        "collisions": 16,
+        "modular_AP_count": 8,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 3,
+        "collisions": 16,
+        "modular_AP_count": 8,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 7,
+        "collisions": 0,
+        "modular_AP_count": 280,
+        "integer_AP_count": 132,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 18,
+        "collisions": 0,
+        "modular_AP_count": 280,
+        "integer_AP_count": 132,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 57,
+        "collisions": 0,
+        "modular_AP_count": 56,
+        "integer_AP_count": 28,
+        "example": [
+          [
+            8,
+            28,
+            48
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 68,
+        "collisions": 0,
+        "modular_AP_count": 56,
+        "integer_AP_count": 28,
+        "example": [
+          [
+            8,
+            28,
+            48
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 182,
+        "collisions": 0,
+        "modular_AP_count": 24,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            84,
+            288,
+            492
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 443,
+        "collisions": 0,
+        "modular_AP_count": 24,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            84,
+            288,
+            492
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 2057,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 1068,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 14557,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 1068,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 45807,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 32318,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 8,
+        "modulus": 390625,
+        "root": 280182,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 8,
+        "modulus": 390625,
+        "root": 110443,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 9,
+        "modulus": 1953125,
+        "root": 280182,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 9,
+        "modulus": 1953125,
+        "root": 1672943,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 169,
+    "q": 13,
+    "cardinality": 20,
+    "cutoff_a": 6,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 5,
+        "collisions": 15,
+        "modular_AP_count": 4,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            4,
+            0,
+            9
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 8,
+        "collisions": 15,
+        "modular_AP_count": 4,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            4,
+            0,
+            9
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 70,
+        "collisions": 11,
+        "modular_AP_count": 8,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            26,
+            0,
+            143
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 99,
+        "collisions": 11,
+        "modular_AP_count": 8,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            26,
+            0,
+            143
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 239,
+        "collisions": 7,
+        "modular_AP_count": 12,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            130,
+            0,
+            2067
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 1958,
+        "collisions": 7,
+        "modular_AP_count": 12,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            130,
+            0,
+            2067
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 239,
+        "collisions": 3,
+        "modular_AP_count": 16,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            169,
+            0,
+            28392
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 28322,
+        "collisions": 3,
+        "modular_AP_count": 16,
+        "integer_AP_count": 0,
+        "example": [
+          [
+            169,
+            0,
+            28392
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 143044,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 228249,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 4826809,
+        "root": 1999509,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 4826809,
+        "root": 2827300,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 169,
+    "q": 17,
+    "cardinality": 20,
+    "cutoff_a": 5,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 4,
+        "collisions": 12,
+        "modular_AP_count": 16,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            1,
+            8,
+            15
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 13,
+        "collisions": 12,
+        "modular_AP_count": 16,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            1,
+            8,
+            15
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 38,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            18,
+            120,
+            222
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 251,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            18,
+            120,
+            222
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 2928,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 1985,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 27493,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 56028,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 1419857,
+        "root": 1029745,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 1419857,
+        "root": 390112,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 325,
+    "q": 5,
+    "cardinality": 60,
+    "cutoff_a": 9,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 2,
+        "collisions": 55,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 3,
+        "collisions": 55,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 7,
+        "collisions": 43,
+        "modular_AP_count": 176,
+        "integer_AP_count": 64,
+        "example": [
+          [
+            0,
+            3,
+            6
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 18,
+        "collisions": 43,
+        "modular_AP_count": 176,
+        "integer_AP_count": 64,
+        "example": [
+          [
+            0,
+            3,
+            6
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 57,
+        "collisions": 31,
+        "modular_AP_count": 252,
+        "integer_AP_count": 100,
+        "example": [
+          [
+            0,
+            25,
+            50
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 68,
+        "collisions": 31,
+        "modular_AP_count": 252,
+        "integer_AP_count": 100,
+        "example": [
+          [
+            0,
+            25,
+            50
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 182,
+        "collisions": 19,
+        "modular_AP_count": 288,
+        "integer_AP_count": 116,
+        "example": [
+          [
+            0,
+            50,
+            100
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 443,
+        "collisions": 19,
+        "modular_AP_count": 288,
+        "integer_AP_count": 116,
+        "example": [
+          [
+            0,
+            50,
+            100
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 2057,
+        "collisions": 8,
+        "modular_AP_count": 240,
+        "integer_AP_count": 176,
+        "example": [
+          [
+            225,
+            1000,
+            1775
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 1068,
+        "collisions": 8,
+        "modular_AP_count": 240,
+        "integer_AP_count": 176,
+        "example": [
+          [
+            225,
+            1000,
+            1775
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 14557,
+        "collisions": 0,
+        "modular_AP_count": 136,
+        "integer_AP_count": 72,
+        "example": [
+          [
+            625,
+            2000,
+            3375
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 1068,
+        "collisions": 0,
+        "modular_AP_count": 136,
+        "integer_AP_count": 72,
+        "example": [
+          [
+            625,
+            2000,
+            3375
+          ]
+        ]
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 45807,
+        "collisions": 0,
+        "modular_AP_count": 40,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            7000,
+            13625,
+            20250
+          ]
+        ]
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 32318,
+        "collisions": 0,
+        "modular_AP_count": 40,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            7000,
+            13625,
+            20250
+          ]
+        ]
+      },
+      {
+        "a": 8,
+        "modulus": 390625,
+        "root": 280182,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            64500,
+            136000,
+            207500
+          ]
+        ]
+      },
+      {
+        "a": 8,
+        "modulus": 390625,
+        "root": 110443,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            64500,
+            136000,
+            207500
+          ]
+        ]
+      },
+      {
+        "a": 9,
+        "modulus": 1953125,
+        "root": 280182,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 9,
+        "modulus": 1953125,
+        "root": 1672943,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 325,
+    "q": 13,
+    "cardinality": 60,
+    "cutoff_a": 6,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 5,
+        "collisions": 47,
+        "modular_AP_count": 156,
+        "integer_AP_count": 72,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 8,
+        "collisions": 47,
+        "modular_AP_count": 156,
+        "integer_AP_count": 72,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 70,
+        "collisions": 27,
+        "modular_AP_count": 304,
+        "integer_AP_count": 144,
+        "example": [
+          [
+            0,
+            13,
+            26
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 99,
+        "collisions": 27,
+        "modular_AP_count": 304,
+        "integer_AP_count": 144,
+        "example": [
+          [
+            0,
+            13,
+            26
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 239,
+        "collisions": 8,
+        "modular_AP_count": 256,
+        "integer_AP_count": 128,
+        "example": [
+          [
+            39,
+            429,
+            819
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 1958,
+        "collisions": 8,
+        "modular_AP_count": 256,
+        "integer_AP_count": 128,
+        "example": [
+          [
+            39,
+            429,
+            819
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 56,
+        "integer_AP_count": 32,
+        "example": [
+          [
+            1014,
+            10478,
+            19942
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 28322,
+        "collisions": 0,
+        "modular_AP_count": 56,
+        "integer_AP_count": 32,
+        "example": [
+          [
+            1014,
+            10478,
+            19942
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 143044,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 228249,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 4826809,
+        "root": 1999509,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 4826809,
+        "root": 2827300,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 325,
+    "q": 17,
+    "cardinality": 60,
+    "cutoff_a": 6,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 4,
+        "collisions": 44,
+        "modular_AP_count": 224,
+        "integer_AP_count": 112,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 13,
+        "collisions": 44,
+        "modular_AP_count": 224,
+        "integer_AP_count": 112,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 38,
+        "collisions": 0,
+        "modular_AP_count": 592,
+        "integer_AP_count": 316,
+        "example": [
+          [
+            4,
+            88,
+            172
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 251,
+        "collisions": 0,
+        "modular_AP_count": 592,
+        "integer_AP_count": 316,
+        "example": [
+          [
+            4,
+            88,
+            172
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 2928,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 1985,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 27493,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 56028,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 1419857,
+        "root": 1029745,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 1419857,
+        "root": 390112,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 24137569,
+        "root": 23747457,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 24137569,
+        "root": 390112,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 425,
+    "q": 5,
+    "cardinality": 60,
+    "cutoff_a": 10,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 2,
+        "collisions": 55,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 3,
+        "collisions": 55,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 7,
+        "collisions": 43,
+        "modular_AP_count": 184,
+        "integer_AP_count": 96,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 18,
+        "collisions": 43,
+        "modular_AP_count": 184,
+        "integer_AP_count": 96,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 57,
+        "collisions": 31,
+        "modular_AP_count": 268,
+        "integer_AP_count": 100,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 68,
+        "collisions": 31,
+        "modular_AP_count": 268,
+        "integer_AP_count": 100,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 182,
+        "collisions": 19,
+        "modular_AP_count": 312,
+        "integer_AP_count": 148,
+        "example": [
+          [
+            0,
+            75,
+            150
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 443,
+        "collisions": 19,
+        "modular_AP_count": 312,
+        "integer_AP_count": 148,
+        "example": [
+          [
+            0,
+            75,
+            150
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 2057,
+        "collisions": 8,
+        "modular_AP_count": 256,
+        "integer_AP_count": 136,
+        "example": [
+          [
+            31,
+            418,
+            805
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 1068,
+        "collisions": 8,
+        "modular_AP_count": 256,
+        "integer_AP_count": 136,
+        "example": [
+          [
+            31,
+            418,
+            805
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 14557,
+        "collisions": 0,
+        "modular_AP_count": 152,
+        "integer_AP_count": 88,
+        "example": [
+          [
+            425,
+            4355,
+            8285
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 1068,
+        "collisions": 0,
+        "modular_AP_count": 152,
+        "integer_AP_count": 88,
+        "example": [
+          [
+            425,
+            4355,
+            8285
+          ]
+        ]
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 45807,
+        "collisions": 0,
+        "modular_AP_count": 32,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            10075,
+            57725,
+            27250
+          ]
+        ]
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 32318,
+        "collisions": 0,
+        "modular_AP_count": 32,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            10075,
+            57725,
+            27250
+          ]
+        ]
+      },
+      {
+        "a": 8,
+        "modulus": 390625,
+        "root": 280182,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            41750,
+            147125,
+            252500
+          ]
+        ]
+      },
+      {
+        "a": 8,
+        "modulus": 390625,
+        "root": 110443,
+        "collisions": 0,
+        "modular_AP_count": 8,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            41750,
+            147125,
+            252500
+          ]
+        ]
+      },
+      {
+        "a": 9,
+        "modulus": 1953125,
+        "root": 280182,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 9,
+        "modulus": 1953125,
+        "root": 1672943,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 10,
+        "modulus": 9765625,
+        "root": 6139557,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 10,
+        "modulus": 9765625,
+        "root": 3626068,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 425,
+    "q": 13,
+    "cardinality": 60,
+    "cutoff_a": 6,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 5,
+        "collisions": 48,
+        "modular_AP_count": 120,
+        "integer_AP_count": 60,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 8,
+        "collisions": 48,
+        "modular_AP_count": 120,
+        "integer_AP_count": 60,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 70,
+        "collisions": 0,
+        "modular_AP_count": 1224,
+        "integer_AP_count": 756,
+        "example": [
+          [
+            6,
+            28,
+            50
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 99,
+        "collisions": 0,
+        "modular_AP_count": 1224,
+        "integer_AP_count": 756,
+        "example": [
+          [
+            6,
+            28,
+            50
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 96,
+        "integer_AP_count": 48,
+        "example": [
+          [
+            79,
+            252,
+            425
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 1958,
+        "collisions": 0,
+        "modular_AP_count": 96,
+        "integer_AP_count": 48,
+        "example": [
+          [
+            79,
+            252,
+            425
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 28322,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 143044,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 228249,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 4826809,
+        "root": 1999509,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 4826809,
+        "root": 2827300,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 425,
+    "q": 17,
+    "cardinality": 60,
+    "cutoff_a": 6,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 4,
+        "collisions": 43,
+        "modular_AP_count": 272,
+        "integer_AP_count": 128,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 13,
+        "collisions": 43,
+        "modular_AP_count": 272,
+        "integer_AP_count": 128,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 38,
+        "collisions": 23,
+        "modular_AP_count": 380,
+        "integer_AP_count": 176,
+        "example": [
+          [
+            0,
+            17,
+            34
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 251,
+        "collisions": 23,
+        "modular_AP_count": 380,
+        "integer_AP_count": 176,
+        "example": [
+          [
+            0,
+            17,
+            34
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 2928,
+        "collisions": 4,
+        "modular_AP_count": 328,
+        "integer_AP_count": 148,
+        "example": [
+          [
+            17,
+            2023,
+            4029
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 1985,
+        "collisions": 4,
+        "modular_AP_count": 328,
+        "integer_AP_count": 148,
+        "example": [
+          [
+            17,
+            2023,
+            4029
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 27493,
+        "collisions": 0,
+        "modular_AP_count": 48,
+        "integer_AP_count": 28,
+        "example": [
+          [
+            425,
+            25211,
+            49997
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 56028,
+        "collisions": 0,
+        "modular_AP_count": 48,
+        "integer_AP_count": 28,
+        "example": [
+          [
+            425,
+            25211,
+            49997
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 1419857,
+        "root": 1029745,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 1419857,
+        "root": 390112,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 24137569,
+        "root": 23747457,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 24137569,
+        "root": 390112,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 625,
+    "q": 5,
+    "cardinality": 36,
+    "cutoff_a": 10,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 2,
+        "collisions": 31,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 5,
+        "root": 3,
+        "collisions": 31,
+        "modular_AP_count": 20,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 7,
+        "collisions": 27,
+        "modular_AP_count": 32,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 25,
+        "root": 18,
+        "collisions": 27,
+        "modular_AP_count": 32,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 57,
+        "collisions": 23,
+        "modular_AP_count": 36,
+        "integer_AP_count": 16,
+        "example": [
+          [
+            0,
+            25,
+            50
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 125,
+        "root": 68,
+        "collisions": 23,
+        "modular_AP_count": 36,
+        "integer_AP_count": 16,
+        "example": [
+          [
+            0,
+            25,
+            50
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 182,
+        "collisions": 19,
+        "modular_AP_count": 40,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            125,
+            250
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 625,
+        "root": 443,
+        "collisions": 19,
+        "modular_AP_count": 40,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            125,
+            250
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 2057,
+        "collisions": 15,
+        "modular_AP_count": 44,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            625,
+            1250
+          ]
+        ]
+      },
+      {
+        "a": 5,
+        "modulus": 3125,
+        "root": 1068,
+        "collisions": 15,
+        "modular_AP_count": 44,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            625,
+            1250
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 14557,
+        "collisions": 11,
+        "modular_AP_count": 48,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            3125,
+            6250
+          ]
+        ]
+      },
+      {
+        "a": 6,
+        "modulus": 15625,
+        "root": 1068,
+        "collisions": 11,
+        "modular_AP_count": 48,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            0,
+            3125,
+            6250
+          ]
+        ]
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 45807,
+        "collisions": 7,
+        "modular_AP_count": 52,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            15625,
+            31250
+          ]
+        ]
+      },
+      {
+        "a": 7,
+        "modulus": 78125,
+        "root": 32318,
+        "collisions": 7,
+        "modular_AP_count": 52,
+        "integer_AP_count": 12,
+        "example": [
+          [
+            0,
+            15625,
+            31250
+          ]
+        ]
+      },
+      {
+        "a": 8,
+        "modulus": 390625,
+        "root": 280182,
+        "collisions": 3,
+        "modular_AP_count": 56,
+        "integer_AP_count": 16,
+        "example": [
+          [
+            0,
+            78125,
+            156250
+          ]
+        ]
+      },
+      {
+        "a": 8,
+        "modulus": 390625,
+        "root": 110443,
+        "collisions": 3,
+        "modular_AP_count": 56,
+        "integer_AP_count": 16,
+        "example": [
+          [
+            0,
+            78125,
+            156250
+          ]
+        ]
+      },
+      {
+        "a": 9,
+        "modulus": 1953125,
+        "root": 280182,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            156250,
+            859375,
+            1562500
+          ]
+        ]
+      },
+      {
+        "a": 9,
+        "modulus": 1953125,
+        "root": 1672943,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 8,
+        "example": [
+          [
+            156250,
+            859375,
+            1562500
+          ]
+        ]
+      },
+      {
+        "a": 10,
+        "modulus": 9765625,
+        "root": 6139557,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 10,
+        "modulus": 9765625,
+        "root": 3626068,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 625,
+    "q": 13,
+    "cardinality": 36,
+    "cutoff_a": 7,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 5,
+        "collisions": 24,
+        "modular_AP_count": 120,
+        "integer_AP_count": 60,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 13,
+        "root": 8,
+        "collisions": 24,
+        "modular_AP_count": 120,
+        "integer_AP_count": 60,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 70,
+        "collisions": 0,
+        "modular_AP_count": 320,
+        "integer_AP_count": 176,
+        "example": [
+          [
+            1,
+            6,
+            11
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 169,
+        "root": 99,
+        "collisions": 0,
+        "modular_AP_count": 320,
+        "integer_AP_count": 176,
+        "example": [
+          [
+            1,
+            6,
+            11
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 3,
+        "modulus": 2197,
+        "root": 1958,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 239,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 28561,
+        "root": 28322,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 143044,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 371293,
+        "root": 228249,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 4826809,
+        "root": 1999509,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 4826809,
+        "root": 2827300,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 7,
+        "modulus": 62748517,
+        "root": 6826318,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 7,
+        "modulus": 62748517,
+        "root": 55922199,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  },
+  {
+    "D": 625,
+    "q": 17,
+    "cardinality": 36,
+    "cutoff_a": 6,
+    "results": [
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 4,
+        "collisions": 20,
+        "modular_AP_count": 224,
+        "integer_AP_count": 112,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 1,
+        "modulus": 17,
+        "root": 13,
+        "collisions": 20,
+        "modular_AP_count": 224,
+        "integer_AP_count": 112,
+        "example": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 38,
+        "collisions": 0,
+        "modular_AP_count": 136,
+        "integer_AP_count": 48,
+        "example": [
+          [
+            1,
+            52,
+            103
+          ]
+        ]
+      },
+      {
+        "a": 2,
+        "modulus": 289,
+        "root": 251,
+        "collisions": 0,
+        "modular_AP_count": 136,
+        "integer_AP_count": 48,
+        "example": [
+          [
+            1,
+            52,
+            103
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 2928,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            301,
+            3178,
+            1142
+          ]
+        ]
+      },
+      {
+        "a": 3,
+        "modulus": 4913,
+        "root": 1985,
+        "collisions": 0,
+        "modular_AP_count": 16,
+        "integer_AP_count": 4,
+        "example": [
+          [
+            301,
+            3178,
+            1142
+          ]
+        ]
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 27493,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 4,
+        "modulus": 83521,
+        "root": 56028,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 1419857,
+        "root": 1029745,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 5,
+        "modulus": 1419857,
+        "root": 390112,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 24137569,
+        "root": 23747457,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      },
+      {
+        "a": 6,
+        "modulus": 24137569,
+        "root": 390112,
+        "collisions": 0,
+        "modular_AP_count": 0,
+        "integer_AP_count": 0,
+        "example": null
+      }
+    ]
+  }
+]

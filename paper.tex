@@ -1,0 +1,144 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}\newtheorem*{remark}{Scope}
+\title[Audited unit-distance reconstruction]{The May 2026 planar unit-distance construction: an audited reconstruction, an explicit certificate, and a norm-shell transfer}
+\author{Alexander Stephen Donahue}
+\thanks{Independent research. AI-assisted mathematical derivation, coding, verification and manuscript preparation using ChatGPT; human research direction and oversight. No peer review or priority claim. ORCID: \href{https://orcid.org/0009-0006-8168-9648}{0009-0006-8168-9648}.}
+\date{26 December 2026}
+\begin{document}
+\begin{abstract}
+We reconstruct the argument of the May 2026 OpenAI disproof of the planar unit-distance conjecture, separating the number-field construction from the geometric projection and the subsequent explicit refinement of Sawin. We reproduce Sawin's published numerical example and give a separately selected finite parameter certificate for an exponent greater than $1.031721$ along an unbounded sequence. It is not a current record. We also derive a norm-shell transfer to integer progression-free sets using a degree-one split prime and give a quantitative obstruction for this particular transfer regime. The finite arithmetic is checked by an exact rational verifier; the number-theory theorems used in the reconstruction remain cited literature dependencies.
+\end{abstract}
+\maketitle
+
+\section{Statements and attribution}
+Write $u(n)$ for the largest number of unordered unit-distance pairs from $n$ planar points. Erd\H{o}s's conjecture $u(n)=n^{1+o(1)}$ was refuted by OpenAI's May 2026 preprint \cite{openai}. The human-digested proof and contextual remarks are given by Alon, Bloom, Gowers, Litt, Sawin, Shankar, Tsimerman, Wang and Wood \cite{remarks}. The published fixed-power conclusion is $u(n)\ge n^{1+\delta}$ for some fixed $\delta>0$ along an unbounded sequence. It does not determine the limit superior exponent, nor does it settle Erd\H{o}s \#142. Sawin \cite{sawin} obtained an explicit ordered-pair bound $n^{1.014114}/C$ along an unbounded sequence. Dividing by two gives the unordered convention.
+
+\section{Reconstruction of the arithmetic and geometric interfaces}
+
+Let $L$ be totally real of degree $f$, let $K=L(i)$, and let $q_1,\dots,q_t$ be distinct primes $1\bmod4$ splitting completely in $L$. Put $Q=\prod_bq_b$ and $D=Q^2$. There are $tf$ conjugate prime pairs of $K$ above the chosen primes. Select one ideal from each pair to obtain $2^{tf}$ distinct products $A$. Pigeonhole according to ideal class and fix a reference product $A_0$ in a largest fiber. Each ratio $A A_0^{-1}$ is principal, say $(\alpha_A)$. Write $c$ for complex conjugation on $K$ and $u_A=\alpha_A/c(\alpha_A)$. Then $u_Ac(u_A)=1$. At each conjugate prime pair, the valuations of $u_A$ are opposite and equal in magnitude to twice the difference between binary choices for $A$ and $A_0$. These valuations distinguish the $u_A$ and show that $Du_A$ is integral. Every complex embedding has $|\sigma(u_A)|=1$. Hence, if $h(K)\leq H^f$, we obtain a set $U$ with
+\[
+ |U|\ge 2^{tf}/h(K)\ge e^{\gamma f},\qquad
+ \gamma=t\log2-\log H.
+\]
+
+In $\mathbb C^f$ use one embedding from each conjugate pair and the lattice image of $D^{-1}\mathcal O_K$. Intersect a coset of this lattice with the product window of $f$ discs of radius $R$. Averaging over cosets bounds expected vertex count by window volume divided by the covolume, and expected ordered selected edge count by $|U|$ times the product overlap volume divided by the same covolume. Their ratio is $|U|\rho_R^f$, where $\rho_R$ is the ratio of the intersection area of two radius-$R$ discs with centers distance one apart to one disc area. Consequently some nonempty window has at least $|U|\rho_R^f$ directed selected edges per vertex. For fixed $R$ large enough, $\log\rho_R> -\gamma/2$. Projection onto one complex coordinate is injective on the coset, because its differences are field elements. Selected edges project to unit-distance edges. Each unordered pair has at most two orientations.
+
+Any nonzero difference of points in the coset has archimedean supremum norm at least $D^{-1}$, by applying the integer absolute norm to the difference multiplied by $D$. Packing translates of the radius-$1/(2D)$ product disc in the expanded window gives $n\le (2RD+1)^{2f}$. Choosing all finite parameters before $f\to\infty$ gives an absolute positive exponent when $\gamma>0$.
+
+For completeness, the field-existence argument is expanded here. OpenAI constructs a cyclic cubic base field $F$ by multiplying primitive cubic characters of distinct prime conductors $r_i\equiv1\pmod 3$, $1\le i\le\ell$. The corresponding cubic fields $L_i$ have disjoint ramified-prime supports, and their compositum $M$ has Galois group $(\mathbb Z/3\mathbb Z)^\ell$: each cubic field has no nontrivial common intersection with the compositum of the others because its prime of ramification does not ramify there. The product character is a surjection onto the order-three character group cutting out $F$. Set $D_1=\prod_i r_i$. The two nontrivial characters of $F$ both have conductor $D_1$, so $|\Delta_F|=D_1^2$. Among the $3^\ell$ characters of $M$, exactly $2\cdot3^{\ell-1}$ have a nonzero $i$-th component. Hence $|\Delta_M|=D_1^{2\cdot3^{\ell-1}}=|\Delta_F|^{[M:F]}$. The relative discriminant has norm one by the tower discriminant formula, so $M/F$ is unramified at every finite prime. Total reality holds because odd-degree cyclic extensions are real here, or by the parity of cubic characters. Thus $M/F$ is everywhere unramified with group $(\mathbb Z/3\mathbb Z)^{\ell-1}$. The maximal unramified pro-$3$ group has generator rank $d\ge\ell-1$ and relation rank $r\le d+C_0$ by the cited Shafarevich bound. Let $E/F$ correspond to the finite quotient by the Frattini subgroup $\Phi(G)=G^3[G,G]$. Apply Chebotarev to the normal closure of $E(i)$ over $\mathbb Q$ to obtain $t=\lfloor(\ell-1)^2/100\rfloor$ distinct completely split rational primes avoiding the finite ramified set. Such a prime is $1\bmod4$, splits in $F$, and at each of its three primes of $F$ the Frobenius representative lies in $\Phi(G)$. Thus quotienting by the closed normal subgroup generated by all these Frobenius elements does not alter the elementary abelian Frattini quotient, while it adds at most $3t$ relations. Imposing at most $3t$ relations retains generator rank and satisfies $r+3t<d^2/4$ for sufficiently large $\ell$. Golod--Shafarevich therefore gives an infinite quotient. Choose descending open normal subgroups of this infinite quotient with indices tending to infinity. Their fixed fields $F_j$ are finite Galois unramified extensions of $F$, with degrees $f_j\to\infty$. Every rational selected prime splits completely, because its original three Frobenius elements now have trivial image. A real place cannot become complex in a $3$-group extension, since the decomposition group at such a place would have order two. The root discriminant of $F_j$ therefore equals that of $F$. Adjoining $i$ has relative discriminant dividing $4\mathcal O_{F_j}$ (using the integral polynomial $X^2+1$), giving $\operatorname{rd}(F_j(i))\le2\operatorname{rd}(F)$ by the tower formula.
+
+Here is one direct derivation of the needed class-number growth from Minkowski's ideal-class bound. In a field of degree $n$ and discriminant $\Delta$, every ideal class has an integral ideal of norm at most $(4/\pi)^{r_2}n!n^{-n}\sqrt{|\Delta|}\le 2^n\sqrt{|\Delta|}$. The ideal Dirichlet series at $s=2$ is at most $\zeta(2)^n$ by local Euler-factor comparison to $n$ rational degree-one factors. Therefore the number of ideals of norm at most $B$ is bounded by $B^2\zeta(2)^n$. This yields $h(K)\le |\Delta_K|(4\zeta(2))^{[K:\mathbb Q]}$, adequate for fixed bounded root discriminant. Taking the first $\ell$ primes $1\bmod3$, the prime number theorem in arithmetic progressions gives $\log D_1=O(\ell\log\ell)$ and $\log\operatorname{rd}(F)=(2/3)\log D_1$. The resulting $h(F_j(i))\le H^{f_j}$ has $\log H=O(\ell\log\ell)$, while $t\log2$ grows quadratically. This proves $\gamma>0$. These statements reconstruct \cite[Proposition 2.2, Theorem 2.3 and Proposition 3.8]{openai}, using the external number-theory premises, not an independent proof of Golod--Shafarevich or the analytic class-number bounds.
+
+\section{Independent exact finite certificate in Sawin's framework}
+
+Sawin \cite[Lemmas 11--12 and Proposition 10]{sawin} allows a bounded inertia degree instead of complete splitting, and uses a quadratic pro-$2$ construction and relative class numbers. We detail the additional proof interfaces before the finite inputs. Let $K/F$ be a CM quadratic extension with $d=[F:\mathbb Q]$. Consider an ideal $I$ of $K$ and a totally positive $\alpha\in N_{K/F}I$. Rescale each complex embedding by $\sqrt{\sigma(\alpha)}$. If $\beta\in I$ and $\beta c(\beta)=\alpha$, the rescaled vector has supremum norm exactly one. For arbitrary nonzero $\beta\in I$, multiplicativity of ideal norms and the principal-ideal absolute norm give
+\[
+ \prod_v\frac{|\sigma_v(\beta)|^2}{\sigma_v(\alpha)}
+ =\frac{[I:(\beta)]}{[N_{K/F}I:(\alpha)]}.
+\]
+The numerator index is a positive integer, so the minimum nonzero rescaled supremum norm is at least $[N_{K/F}I:(\alpha)]^{-1/(2d)}$. If $M$ vectors solve the norm equation, the translated ball of radius $R$ contains all their translates from its radius $R-1$ inner ball. Averaging counts over lattice cosets gives a directed-edge ratio at least $(1-1/R)^{2d}M$. Packing gives a vertex upper bound $(2R[N I:(\alpha)]^{1/(2d)}+1)^{2d}$, and the one-coordinate projection preserves injectivity as before.
+
+The improved ideal-class pigeonhole uses the group $G_K$ of pairs $(J,u)$ consisting of a fractional ideal and a generator of its relative ideal norm, modulo the relation $(J,u)\sim((b)J,bc(b)u)$. The norm maps on units and ideal classes sit in an exact sequence
+\[
+ \mathcal O_K^\times\to\mathcal O_F^\times\to G_K
+ \to\operatorname{Cl}(K)\to\operatorname{Cl}(F).
+\]
+Indeed forgetting the norm generator has image precisely the ideal norm kernel on class groups; its kernel is the unit quotient modulo relative norms. Norms contain squares of all $F$-units, and Dirichlet's theorem gives a quotient of order at most $2^d$. Class field theory bounds the cokernel of the ideal-class norm by two (as in Sawin Lemma 6). Thus $|G_K|\le2^{d+1}h^-(K)$ where $h^-(K)=h(K)/h(F)$.
+
+For prescribed split $F$-primes $\mathfrak p$ and positive multiplicities $k_{\mathfrak p}$, distribute each $k_{\mathfrak p}$ between the conjugate primes of $K$. The resulting ideal products $J$ all have the same norm ideal $B$ and total number $\prod_{\mathfrak p}(k_{\mathfrak p}+1)$. Choose a reference $J_0$. The pairs $(JJ_0^{-1},1)$ map to $G_K$. In a largest fiber, comparing with a representative $(J_*,u)$ produces elements satisfying $(\beta)J_*=JJ_0^{-1}$ and $\beta c(\beta)u=1$. Set $I=J_*^{-1}J_0^{-1}$ and $\alpha=u^{-1}$; then $\beta\in I$ because $J$ is integral, and $\alpha\in NI$. The ideal quotient index is $[NI:(\alpha)]=N_{F/\mathbb Q}B$. Each $J$ determines a disjoint solution class via its principal ideal, and both $\pm\beta$ occur. Consequently
+\[
+ M\ge\frac{\prod_{\mathfrak p}(k_{\mathfrak p}+1)}{2^d h^-(K)}.
+\]
+For Galois $F/\mathbb Q$, a rational prime $p$ with ramification $e_p$ and inertia $f_p$ contributes $d/(e_pf_p)$ local primes and index factor $p^{k_pd/e_p}$. The Louboutin inequality cited in Sawin Lemma 9, together with the Hasse unit index at most two and root-of-unity bound $w_K\le2\lambda^2$, gives
+\[
+ h^-(K)\le8\lambda^2
+ \bigl(\sqrt{\lambda}\log\lambda\, e/(4\pi)\bigr)^d,
+ \qquad \lambda=(|\Delta_K|/|\Delta_F|)^{1/d}.
+\]
+Here $e$ inside the parentheses is Euler's number, not a ramification index. This deep analytic estimate is explicitly a literature premise. Combining the preceding geometric and arithmetic bounds, if $f_p\le2$ and $\lambda$ is fixed, the logarithm of the directed-edge ratio per $2d$ is bounded below by
+\[
+ \log(1-1/R)+\tfrac12\log(2\pi/e)
+ +\sum_p\tfrac{\log(k_p+1)}{4e_p}
+ -\tfrac14\log\lambda-\tfrac12\log\log\lambda
+ \quad\text{up to a fixed prefactor.}
+\]
+The corresponding logarithm of the vertex upper bound per $2d$ is
+$\log(2R\prod_p p^{k_p/(2e_p)}+1)$.
+
+For the infinite-field construction, let $T$ be a set of distinct odd primes with odd count congruent to $3\bmod4$, $D_0=4\prod_{q\in T}q$, and $F_0=\mathbb Q(\sqrt{D_0})$. For $p$ in a finite set $S$, require $p\equiv1\bmod4$ or that $p$ be inert in $\mathbb Q(\sqrt q)$ for some $q\in T$. Define $e_p=2$ for ramified $p$ in $F_0$ and $1$ otherwise, and $s_1$ as the number of split primes in $S$. The budget is
+\[
+ |T|+|S|+s_1+1\le (|T|-1)^2/4.
+\]
+To see why this is a sufficient tower budget, the multiquadratic field obtained by adjoining the square roots of all primes in $T$ is everywhere unramified over $F_0$: for any $q\in T$, the extension of $F_0$ by $\sqrt q$ can equally be formed with the square root of the complementary product. No odd rational prime ramifies in both quadratic subfields, and exactly one of their radicands is $1\bmod4$, so $2$ is not ramified in both either. Thus their compositum over $F_0$ is everywhere unramified and gives generator rank at least $|T|-1$. Each $F_0$-prime above an inert rational $p\in S$ is forced to split by removing its Frobenius element; above every other selected rational prime we remove the square of each Frobenius element to force inertia at most two. The multiquadratic extension survives these relations: its inertia degree over $\mathbb Q$ is at most two and therefore one over $F_0$ if $p$ was inert there. There are $|S|+s_1$ such relations. The cited Shafarevich rank bound over this real quadratic base is $r-d\le2$ before the additional relations. Imposing a relation can either add one relation or eliminate one generator; in either case the new difference $r-d$ increases by at most one. The stated budget gives $r\le d^2/4$ using the surviving rank lower bound and monotonicity of $x^2/4-x$ for $x\ge4$. Hence the quotient is infinite by Golod--Shafarevich. To obtain normal fields over $\mathbb Q$, take each finite Galois layer over $F_0$ and compose with its conjugate under the nontrivial automorphism of $F_0$; unramifiedness and the inertia conditions survive. The degrees grow indefinitely.
+
+Every such $F$ contains the multiquadratic field (take finite layers containing it). For $K=F(i)$, the CM extension is unramified away from $2$ and is also unramified at $2$ since it is obtained by adjoining the square root of $-\prod_{q\in T}q\equiv1\bmod4$. Thus $\lambda=\sqrt{D_0}$, the root discriminant of the real quadratic base. A selected $p\equiv1\bmod4$ splits in $K/F$ automatically. If instead $p$ is inert in a quadratic subfield $\mathbb Q(\sqrt q)$, its inertia degree in $F/\mathbb Q$ is even and therefore two by the imposed conditions; its residue field contains the roots of $X^2+1$ for odd $p$. The local unramified extension by $i$ then adds no inertia. At $p=2$ the same conclusion follows by the unramified quadratic representation of $K/F$ just used, together with even residue degree: at a rational 2-adic place, $F$ contains the unique unramified quadratic extension when its residue degree is even, and $\mathbb Q_2(\sqrt{-\prod q})$ is unramified or split. Hence each selected prime of $F$ splits in $K$. The ramification index remains the quadratic base index $e_p$; the inertia bound is at most two because inert base primes were required to split upstairs. This establishes the field hypotheses in Sawin Lemma 12 without treating complete rational splitting as necessary.
+
+Given integers $k_p\ge1$ and $R>1$, equation (11) of \cite{sawin} gives a positive lower exponent gain equal to the ratio of
+\[
+ \log(1-1/R)+\tfrac12(\log(2\pi)-1)
+ +\sum_{p\in S}\tfrac{\log(k_p+1)}{4e_p}
+ -\tfrac18\log D_0-\tfrac12\log(\tfrac12\log D_0)
+\]
+to
+\[
+ \log\left(2R\prod_{p\in S}p^{k_p/(2e_p)}+1\right).
+\]
+Our source-independent rational arithmetic checker reproduces Sawin's example:
+\[
+ 0.01411442867849823889\le\delta_{\rm Sawin}
+ \le0.01411442867849823890.
+\]
+A separately chosen finite data instance has $|T|=81$, $|S|=1264$, and $82$ ramified, $254$ split, $928$ inert primes in $S$, with $R=65/2$. Its budget is $81+1264+254+1=1600=(81-1)^2/4$. Complete prime lists and multiplicities are in the exact-certificate data. The ratio obeys
+\[
+ 0.03172212003464382325\le\delta_*\le0.03172212003464382326.
+\]
+The lower margin for the threshold $31721/10^6$ exceeds $0.00595811919799044354$ in the numerator-minus-threshold-times-denominator comparison. Thus Sawin's existing theorem, with these explicit checked inputs, yields $u(n)>n^{1.031721}$ along an unbounded sequence after the fixed prefactor is absorbed. This is not a record: prior finite-data optimization and later structural results substantially exceed it; see \cite{emmerich,tao}. The exact extremal exponent remains open; the May result is also distinct from the later power-saving upper bound.
+
+The independent verifier uses trial primality, direct residue enumeration, exact rational arithmetic and explicit interval bounds. For $1\le x\le2$ write $z=(x-1)/(x+1)$; the positive series for $\log x$ has terms $2z^{2j+1}/(2j+1)$ and the omitted tail after $K$ terms is bounded above by $2z^{2K+1}/((2K+1)(1-z^2))$. General positive arguments are reduced into this interval by powers of two. Machin's arctangent identity gives rational bounds for $\pi$ by alternating series. The final denominator correction uses $\log(1+x)\le x$ and an integer power-of-two lower bound on the product. Four corrupted certificates are rejected. These are exact finite arithmetic checks of the cited criterion, not a Lean proof of that criterion.
+
+\section{An integer progression-free norm-shell transfer}
+
+The unit-distance mechanism gives a set of many norm-one algebraic numbers. Rather than using them as differences of lattice points, consider their additive progression constraints.
+
+\begin{theorem}
+Under the arithmetic conditions above, let $q$ be one of the fixed selected completely split primes in $K$. For $a\ge1$ minimal with $q^a>(4D)^{2f}$, there is a subset of $[q^a]$ with no nonconstant three-term arithmetic progression and size at least $e^{\gamma f}$. In particular
+\[
+ r_3(q^a)\ge q^{-\theta}(q^a)^\theta,
+ \qquad \theta=\frac{\gamma}{2\log(4D)}>0.
+\]
+\end{theorem}
+\begin{proof}
+Set $A=DU\subset\mathcal O_K$. Every chosen complex embedding maps $A$ to the radius-$D$ circle. A relation $x+z=2y$ in $A$ implies equality in the triangle inequality on this circle; hence the three points coincide in the embedding and, by injectivity, in the field.
+
+Because $q$ splits completely, choose a prime $\mathfrak p$ over it with ramification and residue degree one. The inclusion of rational integers induces an isomorphism
+\[
+ \mathbb Z/q^a\mathbb Z\cong\mathcal O_K/\mathfrak p^a.
+\]
+Indeed the integer kernel is $q^a\mathbb Z$ since $v_{\mathfrak p}(q)=1$, and each quotient has $q^a$ elements.
+If an image relation $x+z=2y$ occurs, put $\beta=x+z-2y\in\mathfrak p^a$. If $\beta\ne0$, then the positive integer $|N_{K/\mathbb Q}\beta|$ is divisible by $q^a$, yet $|\sigma(\beta)|\le4D$ for every embedding. This contradicts $q^a>(4D)^{2f}$. Therefore $\beta=0$, and the circle argument forces $x=y=z$. The identical norm argument for $x-y$ proves injectivity. Choose ordinary residue representatives and translate by one. Minimality of $a$ yields $q^a\le q(4D)^{2f}$, from which the stated estimate follows.
+\end{proof}
+
+\begin{remark}
+This is not an improvement on the existing integer progression-free lower bounds. In the specific binary ideal-choice family, $|U|\le2^{tf}$ while $D\ge5^{2t}$; the modulus chosen by this proof consequently satisfies
+\[
+ \frac{\log|U|}{\log(q^a)}\le \frac{\log2}{4\log5}<0.108.
+\]
+A more general obstruction holds for any integral CM shell with every complex embedding of modulus $D$ and the same worst-case modulus cutoff. Partition each of the $f$ complex circles into $m=\lceil 2\pi D\rceil+1$ half-open arcs of length less than one. Two distinct integral elements cannot have the same arc tuple, since every complex difference would be less than one and its nonzero integral norm would have absolute value less than one. Thus $|A|\le m^f$. For integral $D\ge1$, $\pi<7/2$ gives $m\le7D+1\le8D$. Since $(8D)^4\le(16D^2)^3$ and $N=q^a>(4D)^{2f}$, we get $|A|<N^{3/4}$ uniformly even when $D$ grows. This obstructs only this specific worst-case norm-safe cutoff, not smaller admissible moduli. The stronger binary-choice obstruction applies to that more restricted family, not all possible arithmetic shells. A near-linear 4c construction requires a different shell family or a much smaller admissible modulus, together with an all-$N$ transfer. Neither is proved. The accompanying exact Gaussian-integer diagnostic covers 30 shell-prime combinations, 348 residue-root controls, and 220 undersized-modulus collision or progression traps. These experiments support, but do not replace, the proof.
+\end{remark}
+
+\section{Formalization boundary}
+The standalone zero-Mathlib Lean 4.36.0 file proves the natural-number divisibility cutoff and finite budget arithmetic (six named proof endpoints). Its recursive fresh kernel replay passed with exit zero. It does not formalize the field norm or class-field tower, the logarithm interval checker, or the full geometric argument. The exact exponent calculation is not a new Lean-verified record. We make no assertion of full 84a or 4c closure.
+
+\begin{thebibliography}{9}
+\bibitem{openai} OpenAI, \emph{Planar Point Sets with Many Unit Distances}, 20 May 2026. \href{https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf}{Official preprint}.
+\bibitem{remarks} N. Alon, T. F. Bloom, W. T. Gowers, D. Litt, W. Sawin, A. Shankar, J. Tsimerman, V. Wang, M. M. Wood, \emph{Remarks on the disproof of the unit distance conjecture}, \href{https://arxiv.org/abs/2605.20695v1}{arXiv:2605.20695v1}, 2026.
+\bibitem{sawin} W. Sawin, \emph{An explicit lower bound for the unit distance problem}, \href{https://arxiv.org/abs/2605.20579v1}{arXiv:2605.20579v1}, 2026.
+\bibitem{emmerich} M. T. M. Emmerich, \emph{Optimizing Explicit Unit-Distance Lower-Bound Certificates}, \href{https://arxiv.org/abs/2606.03419v5}{arXiv:2606.03419v5}, 2026.
+\bibitem{tao} T. Tao et al., \emph{Optimization problems: the Erd\H{o}s unit distance exponent 84a}, \href{https://teorth.github.io/optimizationproblems/constants/84a.html}{live catalogue}, accessed 26 December 2026. Distinguishes starred and unstarred results.
+\end{thebibliography}
+\end{document}

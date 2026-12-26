@@ -1,0 +1,27 @@
+{
+  "source": "Arithmetic.lean",
+  "lean_version": "4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "compile_exit": 0,
+  "fresh_exit": 0,
+  "fresh_seconds": "66.7544898",
+  "named_axioms": [
+    "'UnitDistanceMay20.positive_norm_excludes_modular_defect' depends on axioms: [propext]",
+    "'UnitDistanceMay20.modular_defect_zero' depends on axioms: [propext]",
+    "'UnitDistanceMay20.sawin_baseline_budget' does not depend on any axioms",
+    "'UnitDistanceMay20.alternate_budget' does not depend on any axioms",
+    "'UnitDistanceMay20.alternate_partition' does not depend on any axioms",
+    "'UnitDistanceMay20.gaussian_cutoff_example' does not depend on any axioms"
+  ],
+  "source_sha256": "cbe9a758206686406caf7bbf626a2923a01cf5c8976a540d0245a290e0ee3664",
+  "scope": "Nat divisibility and finite budget/partition arithmetic only",
+  "replayed_original_source_sha256": "5c6b204724cbce52dd5bb8da67f7350d1f6345a76e1b7e452b8f33cd1c3cabe9",
+  "source_line_ending_normalization": {
+    "verified": "Byte-for-byte original matches recorded fresh source SHA; tracked file obtained solely by CRLF to LF replacement",
+    "original_crlf_line_numbers": [
+      28
+    ],
+    "original_lone_cr_count": 0,
+    "original_bom": false
+  }
+}

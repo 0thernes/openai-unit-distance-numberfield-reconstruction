@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this independent reconstruction and its evidence boundary when referring to the original companion calculations or norm-shell transfer."
+title: "The May 2026 planar unit-distance construction: audited reconstruction and norm-shell transfer"
+authors:
+  - family-names: Donahue
+    given-names: Alexander Stephen
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+version: "0.1.0-draft"
+type: software
+abstract: "An independent audited reconstruction of OpenAI's May 2026 unit-distance conjecture disproof, with a reproduced and independent finite certificate in Sawin's framework, a scoped norm-shell progression-free transfer and exact arithmetic checks. Not a record, not an independent proof of the class-field-tower ingredients, and not an Erdős 142 solution. AI-assisted derivation, code, checking, and writing with Alexander Stephen Donahue's research direction and oversight."
+keywords:
+  - unit-distance problem
+  - algebraic number theory
+  - Golod-Shafarevich
+  - arithmetic progressions
+  - exact arithmetic

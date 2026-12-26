@@ -1,0 +1,7 @@
+*.olean
+*.ilean
+*.log
+*.aux
+*.out
+__pycache__/
+search-candidates-expanded.json
