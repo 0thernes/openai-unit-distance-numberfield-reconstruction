@@ -21,3 +21,5 @@ jobs:
         run: python -B norm-cutoff-sharp/verify.py
       - name: Verify archived completed hosted replay receipt
         run: python -B hosted-replay-result/verify.py
+      - name: Replay tame-seed and explicit class-budget finite arithmetic
+        run: python -B tame-seed-class-budget/verify.py

@@ -11,3 +11,14 @@ Alexander Stephen Donahue, Independent Researcher, Spokane, Washington, USA; ORC
 | v0.2 archive provenance | Prior repository commit e42b7940a8392d23a10d552c7396c05d0c9ed1d8, 36 Git files, SHA-256 6248190a4a87598fab3b0013706b7d76d92e7c4dcddf146b2498c43983cbd61b, verified prior DOI [10.5281/zenodo.25645245](https://doi.org/10.5281/zenodo.25645245). This is NOT assigned to v0.3; no verified v0.2 SWHID. |
 
 No independent mathematical validation of the imported universal critical-line proof, RH/GRH resolution, all-N bound, exact unit-distance exponent, new current record, or Erdős #142/4c solution is asserted.
+
+## v0.4.0 additive development claim ledger
+
+| Claim | Evidence and scope |
+|---|---|
+| Tame cyclic cubic seed and everywhere-unramified elementary abelian extension; exact cubic discriminant R0² | Independent mathematical local uniformizer/derivative and CRT inertia reduction, with classical cyclotomic/local-global inertia inputs. Written proof and independent receipt, not new Lean source. |
+| h(K) ≤ (4A/3)^n, A ≥ max(1,rd(K)); declared CM budget H=(64/9)R0^(4/3) | Direct finite ideal-norm tuple counting, exact Minkowski input, independent exact controls. No sharpness claim. |
+| Seven finite seed frontier rows and exact resource gate | First crossings of sufficient stated bound within initial prime lists, conditional on actual imported C0, no explicit split primes or full tower formalization. |
+| Actual Mathlib import interface inventory | 16 file hashes and 21 declaration anchors at immutable tree; no new elaboration, no 4.35/4.36 compatibility claim. |
+
+See [scoped proof and receipts](tame-seed-class-budget/README.md). Earlier claim-ledger entries and external replay remain historical and unmodified. No DOI/SWHID assigned to the candidate.

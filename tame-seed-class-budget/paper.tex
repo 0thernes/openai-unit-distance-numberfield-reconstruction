@@ -1,0 +1,156 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=0.9in}
+\usepackage[breaklinks=true]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\title[Explicit May20 field budgets]{Tame inertia, an explicit class-number bound, and exact field-budget gates in the May 2026 unit-distance construction}
+\author{Alexander Stephen Donahue}
+\address{Independent Researcher, Spokane, Washington, USA}
+\thanks{ORCID 0009-0006-8168-9648. AI-assisted mathematical reconstruction, exact arithmetic and source audit.}
+\subjclass[2020]{11R18,11R29,11R32,11R37,52C10,03B35}
+\date{26 December 2026}
+\begin{document}
+\begin{abstract}
+We isolate the missing arithmetic interfaces in the May 2026 planar unit-distance reconstruction. A local tame-inertia proof of the elementary abelian unramified cubic seed avoids the global conductor--discriminant formula. A finite ideal-counting argument gives the explicit class-number bound $h(K)\le (4A/3)^n$ for root discriminant at most $A$, and exact integer resource tests suffice for a conditional Golod--Shafarevich parameter choice. Classical cyclotomic, local field, Shafarevich, Chebotarev and Golod--Shafarevich facts remain identified inputs; no new complete Lean proof or numerical unit-distance record is claimed.
+\end{abstract}
+\maketitle
+
+\section{Source and target}
+The original source is OpenAI's May 20 manuscript \cite{openai}, pp.~10--14, Propositions 3.2--3.8; the geometric transfer is Theorem 2.3 and Lemmas 2.4--2.6 on pp.~7--9. The author's earlier independent reconstruction \cite{own} left the class-field construction and the class-number estimate as written, cited inputs. This is an independent analytical refinement of those source-specific lemmas, not a replay of Brian Yu's separate stronger analytic construction or a new disproof of an already refuted conjecture.
+
+We use $R_0=\prod_{i=1}^{\ell}r_i$ for the product of auxiliary seed primes $r_i\equiv1\pmod3$, and $D=(\prod_{b=1}^t q_b)^2$ for the entirely different denominator of selected split primes. Keep these products distinct. For a number field $K$ let $n=[K:\mathbb Q]$, $r_1(K)+2r_2(K)=n$, and $\operatorname{rd}(K)=|\operatorname{disc}(K)|^{1/n}$.
+
+\section{The tame inertia route to the cubic seed}
+
+\begin{lemma}
+Let $r$ be an odd rational prime. The cyclotomic extension $\mathbb Q(\zeta_r)/\mathbb Q$ is unramified away from $r$ and totally ramified at $r$. The unique cyclic cubic subfield when $r\equiv1\pmod3$ is totally real, unramified away from $r$, and totally ramified with index three at $r$.
+\end{lemma}
+\begin{proof}
+The standard cyclotomic Galois identification is $\operatorname{Gal}(\mathbb Q(\zeta_r)/\mathbb Q)\cong(\mathbb Z/r\mathbb Z)^\times$, cyclic of order $r-1$. For $p\ne r$, the reduction of $X^r-1$ modulo $p$ is separable because its derivative is $rX^{r-1}$. Its monic factor $\Phi_r$ is thus separable modulo $p$; the discriminant of the integral power basis is not divisible by $p$. The field discriminant divides that order discriminant, so no such $p$ ramifies. At $r$, the polynomial
+\[
+ \Phi_r(1+X)=\sum_{j=1}^r \binom{r}{j}X^{j-1}
+\]
+is Eisenstein: all coefficients other than the leading one divisible by $r$ and constant term $r$ not divisible by $r^2$. Over $\mathbb Q_r$ an Eisenstein root has valuation $1/(r-1)$ in the base normalization, forcing total ramification and degree $r-1$. In particular there is only one prime above $r$ in the global cyclotomic extension. In the degree-three quotient of this cyclic Galois group, complex conjugation (order two) maps trivially and the inertia group at $r$ surjects onto the whole quotient. Away from $r$ the inertia is trivial. The cubic subfield is therefore real and totally ramified at $r$ only.
+\end{proof}
+This uses standard local Eisenstein and field-discriminant/ramification facts but not the global conductor--discriminant formula.
+
+\begin{lemma}[Elementary tame cubic different]
+Let $L/K$ be a totally ramified separable extension of complete discretely valued fields of degree three with residue characteristic $p\ne3$. Then $\mathcal O_L$ is monogenic over $\mathcal O_K$ by any uniformizer $\pi$ of $L$, and the different has valuation two in the normalized $L$ valuation.
+\end{lemma}
+\begin{proof}
+Normalize $v_L(\pi)=1$, so $v_L(a)=3v_K(a)$ on $K^\times$. The three elements $1,\pi,\pi^2$ are linearly independent over $K$ since nonzero summands $a_j\pi^j$ have valuations distinct modulo three and a unique smallest valuation cannot cancel. They form a basis. For the same reason, an element in this basis is integral iff each coefficient lies in $\mathcal O_K$: the minimum valuation is nonnegative precisely then. Hence $\mathcal O_L=\mathcal O_K[\pi]$.
+
+Write the monic minimal polynomial $P(X)=X^3+c_2X^2+c_1X+c_0$. The relation at $\pi$ forces $v_L(c_0)=3$ and $v_L(c_1),v_L(c_2)\ge3$ (allowing zero coefficients): the only possible cancellation with leading valuation three is the constant term; any smaller minimum would be unique, since the other residues modulo three differ. Thus $P$ is Eisenstein. Because the residue characteristic is not three, $3$ is a valuation unit. The derivative
+\[
+ P'(\pi)=3\pi^2+2c_2\pi+c_1
+\]
+has valuation two, as its first term has valuation two and the other nonzero terms have valuation at least four and three, respectively.
+
+For completeness the monogenic different formula follows from an elementary trace-dual argument. For separable monic $P$ of degree $e$, Lagrange interpolation of $X^j$ at its roots shows
+\[
+ \operatorname{Tr}_{L/K}(\pi^j/P'(\pi))=
+ \begin{cases}0&0\le j<e-1,\\1&j=e-1.\end{cases}
+\]
+Higher powers reduce modulo $P$ with integral coefficients, so the trace pairing matrix between the power basis and the basis $\{\pi^j/P'(\pi):0\le j<e\}$ has integral entries, zeros below the antidiagonal in the sense $i+j<e-1$, and ones on that antidiagonal. Its determinant is a unit. Consequently the second lattice is exactly the trace-dual of the first; the inverse different is $P'(\pi)^{-1}\mathcal O_L$ and the different is $(P'(\pi))$. The computed valuation is two. This proof explains why a residue characteristic three wild counterexample is outside the assertion.
+\end{proof}
+
+\begin{theorem}[Unramified cubic seed by inertia]
+Let $r_1,\dots,r_\ell$ be distinct primes $1\bmod3$, $L_i$ the cyclic cubic subfield of $\mathbb Q(\zeta_{r_i})$, and $M$ their compositum. Use the CRT identification of $\operatorname{Gal}(M/\mathbb Q)$ with $(\mathbb Z/3)^\ell$, and let $F$ be the degree-three fixed field of the kernel of the sum map (or any sum with every coefficient nonzero). Then $M/F$ is everywhere unramified, with group $(\mathbb Z/3)^{\ell-1}$, and
+\[
+ |\operatorname{disc}(F)|=R_0^2,
+ \qquad \operatorname{rd}(F)=R_0^{2/3}.
+\]
+\end{theorem}
+\begin{proof}
+In $\mathbb Q(\zeta_{R_0})$ the cyclotomic Galois identification and CRT give the product of unit groups at the distinct primes. Passing to cubic quotients gives the group of $M$ as asserted. This proves independence of the cubic factors without a disjointness assumption. Each inertia group at $r_i$ projects trivially to every other cyclotomic factor (unramified there) and surjects onto the inertia of its own factor (the usual inertia exact quotient for a finite Galois subextension). In CRT coordinates it is therefore precisely the $i$th coordinate group, and remains the coordinate $C_3$ in the quotient for $M$. All other rational primes are unramified in the compositum. Let $H$ be the kernel of the chosen map to $C_3$. Its size is $3^{\ell-1}$ and it meets every coordinate axis trivially, because each coefficient is nonzero. Relative inertia in $M/F$ is the intersection of absolute inertia with $H$, hence trivial. Both fields are real since all cubic factors are real. This proves everywhere unramified.
+
+The image of each coordinate inertia in $\operatorname{Gal}(F/\mathbb Q)$ is the whole $C_3$. Thus $r_i$ is totally ramified in $F$, with $e=3$, residue degree and number of primes both one, and $r_i\ne3$. The preceding tame cubic local lemma gives different exponent two. The global discriminant norm has at $r_i$ exponent $2$ and has no support elsewhere. This proves the formula and root discriminant, avoiding the global conductor--discriminant product. If a sum coefficient is zero, that axis instead lies in $H$ and the relative unramified conclusion fails at that prime; the hypothesis is essential.
+\end{proof}
+
+The local and global inertia restriction facts, completion of a number field at a finite prime, and local-to-global different factorization are standard field-theoretic inputs. The proof makes the precise tame exponent bridge elementary once those foundations are available.
+
+\section{Explicit class-number bound without an analytic zeta theorem}
+
+\begin{lemma}[Finite ideal counting]
+For a degree-$n$ number field and real $X\ge1$, the number of nonzero integral ideals of norm at most $X$ is at most
+\[
+ X^2\left(\sum_{k=1}^{\lfloor X\rfloor}k^{-2}\right)^n\le 2^n X^2.
+\]
+\end{lemma}
+\begin{proof}
+For each rational prime $p$, enumerate the primes $\mathfrak p_1,\ldots,\mathfrak p_g$ above it in a fixed ordering, with residue degrees $f_j\ge1$ and $g\le n$. A nonzero integral ideal has unique factorization, with exponents $a_{p,j}\ge0$. Its $p$-part of absolute norm is $p^{\sum_j f_j a_{p,j}}$. Encode the ideal as the $n$-tuple whose $j$th component is $\prod_p p^{f_j a_{p,j}}$, padding by zeros in the exponent vector when $p$ has fewer than $j$ prime ideals. All components are positive integers and their product equals the absolute norm. Unique rational prime factorization and fixed ordering recover all $a_{p,j}$, so this is injective, including the unit ideal. If the product is at most $X$, each component is at most $\lfloor X\rfloor$ and $1\le X^2/(\prod k_j)^2$. Sum this over tuples and then all tuples in the full box. Finally
+\[
+ \sum_{k=1}^B k^{-2}\le1+\sum_{k=2}^B\frac1{k(k-1)}
+ =2-1/B\le2.
+\]
+No Euler product or analytic continuation is needed.
+\end{proof}
+
+\begin{theorem}[Uniform explicit class bound]
+For every number field $K$ of degree $n\ge1$ and real $A\ge\max(1,\operatorname{rd}(K))$,
+\[
+ h(K)\le (4A/3)^n\le\max(2,A)^{2n}.
+\]
+\end{theorem}
+\begin{proof}
+Minkowski's exact ideal-class bound supplies an integral representative of each class with norm at most
+\[
+ X=(4/\pi)^{r_2(K)}\frac{n!}{n^n}\sqrt{|\operatorname{disc}(K)|}.
+\]
+Since the class group contains the identity and every ideal norm is at least one, the actual bound $X$ is at least one. The preceding count gives
+\[
+ h(K)\le 2^n(4/\pi)^{2r_2(K)}(n!/n^n)^2 A^n.
+\]
+For every $n\ge2$ we have the elementary inequality
+$2^n(n!)^2\le n^{2n}$. For even $n$, the first $n/2$ factors $k/n$ in $n!/n^n$ are at most $1/2$ and the others at most one; after squaring the claimed result follows. For odd $n\ge3$, the first $(n-1)/2$ factors are at most $1/2$, while the middle factor $(n+1)/(2n)\le2/3$ has square $4/9<1/2$. This supplies the missing half. Since $2r_2\le n$ and $3<\pi<4$, the preceding class bound is at most $(4A/3)^n$. Degree one is $\mathbb Q$, class number one. If $A\ge2$ then $4A/3\le A^2$; otherwise $4A/3\le4$. The result follows.
+\end{proof}
+This is a direct explicit version of source Proposition 3.7, with absolute exponent two in its coarse max form. Its only nontrivial imported geometric input is the standard ideal-class Minkowski bound; the counting step is finite and amenable to an independent formal proof.
+
+\section{Fixed resource inequality for the actual pro-3 tower}
+
+Use the seed theorem. Let $d_0=\ell-1$ and let $G$ be the maximal everywhere-unramified pro-3 Galois group of $F$. It has generator rank $d\ge d_0$ because the seed extension provides the elementary abelian quotient. Retain the source external inputs verbatim: the absolute Shafarevich relation bound $r(G)\le d+C_0$; the Frattini quotient statement; Chebotarev supplying finitely many distinct rational primes $q_b\equiv1\pmod4$ splitting in the normal closure of the Frattini field adjoined $i$; and Golod--Shafarevich's finite nontrivial group inequality $r>d^2/4$.
+
+Killing Frobenius at each of the three primes of $F$ above each $q_b$ adds at most $3t$ relations without lowering $d$. Thus any integer $t\ge1$ satisfying
+\[
+ d_0+C_0+3t<d_0^2/4,\qquad d_0\ge2
+\]
+is sufficient for an infinite quotient: $d^2/4-d$ is increasing for $d\ge2$. It has finite normal layers of unbounded degree, since an infinite profinite group has finite quotients of unbounded order (otherwise an inverse system of finite quotient orders would have a maximal order and stabilize; Hausdorff residual triviality would force the group finite). Each killed Frobenius persists as identity in every layer; extensions are unramified, so the selected primes split. Odd degree forbids complexification of real places. Root discriminant stays $R_0^{2/3}$. Adjoining $i$ has relative discriminant dividing $(4)$, hence $\operatorname{rd}(K_j)\le2R_0^{2/3}$. This follows from the discriminant of the order with basis $1,i$; passage to maximal order can only divide it.
+
+The explicit class bound with $n=2f_j$ now gives
+\[
+ h(K_j)\le H^{f_j},\qquad H=\frac{64}{9}R_0^{4/3}.
+\]
+Consequently the actual source ideal-choice gain $\gamma=t\log2-\log H$ for this declared class bound $H$ is strictly positive exactly when the sufficient explicit budget inequality
+\[
+ 9^3 2^{3t}>64^3 R_0^4
+\]
+holds. This is an integer comparison, no logarithmic rounding. The source chooses $t=\lfloor d_0^2/100\rfloor$ and proves feasibility for large $\ell$ by the prime number theorem in progressions and its qualitative $C_0$. We can additionally test finite concrete seed lists and alternative conservative $t=\lfloor d_0^2/b\rfloor$ with $b>12$. For each $b$ the following is the first $\ell$ satisfying the displayed explicit class budget among initial primes $1\bmod3$, verified by integer sieve and comparison. The last column is the greatest integer $C_0$ for which the strict relation inequality is proven for every $d\ge d_0$.
+\[
+\begin{array}{r|r|r|r|r}
+ b&\ell&r_\ell&t&C_0\ \text{allowance}\\\hline
+100&1791&33703&32041&703111\\
+32&484&7741&7290&35969\\
+24&346&5323&4959&14534\\
+20&279&4111&3864&7450\\
+16&215&3109&2862&2648\\
+14&183&2557&2366&1000\\
+13&168&2293&2145&370
+\end{array}
+\]
+These are conditional exact resource choices, not an assertion of a specific numerical Shafarevich constant or explicit Frobenius primes. No claim that the table is optimal over other seed fields, $t$, or relation estimates. The original theorem's unspecified absolute $C_0$ is not silently replaced by a finite guessed value. Chebotarev primes remain existential and their sizes affect the geometric exponent. Even looser split budget may produce huge primes; no numerical record follows.
+
+For the geometric transfer one may further avoid an exact circle-overlap integration: the radius-$R$ disc and its translate by distance one contain the disc about the midpoint of radius $R-1/2$, so overlap ratio $\rho_R\ge(1-1/(2R))^2$ for $R\ge1$. Using $\log(1-x)\ge-2x$ for $0\le x\le1/2$, we obtain $\log\rho_R\ge-2/R$. Choose $R>\max(1,4/\gamma)$ to ensure the source strict $\log\rho_R>-\gamma/2$. This is a certified constructive geometric input once a positive lower $\gamma$ is known, not a new asymptotic exponent.
+
+\section{Formal import boundary and reproducibility}
+The source ledger binds the exact original PDF, own reconstruction commit, and a pinned Mathlib tree with 16 file hashes and 21 declaration locators. Available mathematical interfaces include cyclotomic Galois group, CRT, inertia cardinal/ramification index, multiplicativity, discriminant norms and tower formula, monogenic conductor/different identity, Minkowski ideal class and norm degree formulas. The minimal new supporting proof targets are stated in the accompanying import map: cyclic seed inertias, tame cubic local monogeneity/derivative valuation, finite ideal-to-tuple injection plus finite telescoping and factorial cancellation. They are analytical derivations with exact controls, not new elaborated Lean code. Major remaining formal gates include the full local/cyclotomic field construction wiring and the external Shafarevich, Chebotarev, Golod--Shafarevich, maximal unramified profinite tower construction and the actual geometric measure integration. Source names alone do not prove these imported hypotheses. The proof is independent of the externally hosted Yu replay. No release, registry action or priority claim.
+
+\begin{thebibliography}{9}
+\bibitem{openai} OpenAI, \emph{Planar Point Sets with Many Unit Distances}, 20 May 2026. \href{https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf}{Official source}.
+\bibitem{own} Alexander Stephen Donahue, \emph{The May 2026 planar unit-distance construction: an audited reconstruction, an explicit certificate, and a norm-shell transfer}, source-pinned companion, December 2026.
+\bibitem{neukirch} J. Neukirch, \emph{Algebraic Number Theory}, Springer, 1999, chapters I and II (local fields, different and Minkowski), chapter VII (Chebotarev).
+\bibitem{washington} L. C. Washington, \emph{Introduction to Cyclotomic Fields}, Springer, 1997.
+\bibitem{gs} E. S. Golod and I. R. Shafarevich, \emph{On the class field tower}, Izv. Akad. Nauk SSSR Ser. Mat. 28 (1964), 261--272.
+\end{thebibliography}
+\end{document}

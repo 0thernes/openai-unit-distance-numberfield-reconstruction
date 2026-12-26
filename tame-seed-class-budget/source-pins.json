@@ -1,0 +1,110 @@
+{
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "mathlib_files": {
+    "Mathlib/Data/ZMod/Basic.lean": {
+      "anchors": {
+        "def chineseRemainder": 889
+      },
+      "sha256": "f86120453447f00e0c87188381e0e8d15e0d8c85a080c8f8a8ba2da04f5e2f8a"
+    },
+    "Mathlib/NumberTheory/Cyclotomic/Discriminant.lean": {
+      "anchors": {
+        "theorem discr_odd_prime": 195
+      },
+      "sha256": "9644256851e348c5808b4e7fb3dc3fc2ffb4fc117694aa11e3c71c5976f40bdb"
+    },
+    "Mathlib/NumberTheory/Cyclotomic/Gal.lean": {
+      "anchors": {
+        "noncomputable def autEquivPow": 77,
+        "noncomputable def galCyclotomicEquivUnitsZMod": 139
+      },
+      "sha256": "1389084c5ec5ad564c8cc8d178299959a3cc34b3bb5bf3d8ec5f7c1b427bf9eb"
+    },
+    "Mathlib/NumberTheory/NumberField/ClassNumber.lean": {
+      "anchors": {
+        "noncomputable def classNumber": 65,
+        "theorem exists_ideal_in_class_of_norm_le": 78
+      },
+      "sha256": "1c5af9a121e3981ccf3e73fec46dd9957c9901787def36d2a87731d873feb17e"
+    },
+    "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean": {
+      "anchors": {
+        "theorem exists_ne_zero_mem_ideal_of_norm_le_mul_sqrt_discr": 146
+      },
+      "sha256": "b97a66a2602090830ec0f661e1338fe9b5ac1eb93e8df4b0623b5d517bbc3e87"
+    },
+    "Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean": {
+      "anchors": {
+        "theorem Algebra.discr_eq_discr_of_toMatrix_coeff_isIntegral": 98
+      },
+      "sha256": "f77569aab06be3e18ab24d34ea678de4b77d12016a7af4ca642305af7c13922d"
+    },
+    "Mathlib/NumberTheory/NumberField/Discriminant/Different.lean": {
+      "anchors": {
+        "lemma not_dvd_discr_iff_isUnramifiedIn": 191,
+        "theorem natAbs_discr_eq_absNorm_differentIdeal_mul_natAbs_discr_pow": 89
+      },
+      "sha256": "6a663cf3cb61b28296baeb4af95087f58efcaf29472a53b174d40f1937e7432c"
+    },
+    "Mathlib/NumberTheory/RamificationInertia/Galois.lean": {
+      "anchors": {
+        "lemma card_inertia_eq_ramificationIdxIn": 315,
+        "theorem ncard_primesOver_mul_ramificationIdxIn_mul_inertiaDegIn": 222
+      },
+      "sha256": "8e098eb9ef652057f428751dd6cd949294602e8463c662f712cdd3bf5977d592"
+    },
+    "Mathlib/NumberTheory/RamificationInertia/HilbertTheory.lean": {
+      "anchors": {
+        "theorem IsInertiaField.rank_left": 265
+      },
+      "sha256": "1201a0df624cc0b221328c18917af44a96308d7bf45636fff35029f21477f1dc"
+    },
+    "Mathlib/NumberTheory/RamificationInertia/Inertia.lean": {
+      "anchors": {
+        "lemma absNorm_eq_pow_inertiaDeg [": 199
+      },
+      "sha256": "7d31262c4d8a89d4655b5333fd442766d5e9ea3228ef0e7e9e8957182333f3d4"
+    },
+    "Mathlib/RingTheory/Conductor.lean": {
+      "anchors": {
+        "theorem conductor_eq_top_of_adjoin_eq_top": 49
+      },
+      "sha256": "02b1b6f58f701a7a85003682108d9015640db52826deabc3b8e6d80f021d8773"
+    },
+    "Mathlib/RingTheory/DedekindDomain/Different.lean": {
+      "anchors": {
+        "lemma conductor_mul_differentIdeal": 638
+      },
+      "sha256": "d128a5d3a339a6f096d97511e27e8948c2db1b3e8c330775bdd64121f6e7d014"
+    },
+    "Mathlib/RingTheory/Discriminant.lean": {
+      "anchors": {
+        "theorem discr_of_matrix_mulVec": 114,
+        "theorem discr_of_matrix_vecMul": 107
+      },
+      "sha256": "96610d1a164509580b14179dae79571d2933c35f74519502e9012c463bfb722c"
+    },
+    "Mathlib/RingTheory/Polynomial/Eisenstein/Basic.lean": {
+      "anchors": {
+        "theorem irreducible (hf : f.IsEisensteinAt": 232
+      },
+      "sha256": "1d5bc706d122d98e662fcf884b5c3ad30078b8ebc39aa02315b78c7a5d32d985"
+    },
+    "Mathlib/RingTheory/RamificationInertia/Inertia.lean": {
+      "anchors": {
+        "theorem natAbs_pow_inertiaDeg [": 208
+      },
+      "sha256": "bd38ac6a8b7a7b0cca59041e18b9b90d334936858b8ed637849e9dcbb8bf5346"
+    },
+    "Mathlib/RingTheory/RamificationInertia/Ramification.lean": {
+      "anchors": {
+        "theorem ramificationIdx_tower [": 275
+      },
+      "sha256": "21f8b46d93925fdbae8c5ced0bcf78049d5be305a34ca9602c7b34df20aebe02"
+    }
+  },
+  "own_reconstruction_commit": "59da71735973a66aeb29ab32e307c8156592526e",
+  "own_reconstruction_sha256": "d149cf60111cf33391dd118d5e52ac4a4f61cfc1dfec77beb59637c462e083d5",
+  "source_sha256": "62b5de8cacdfbc0f13ae1940aa81659cd233e6945b936612fbeab0ab8ab3d383",
+  "source_url": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf"
+}

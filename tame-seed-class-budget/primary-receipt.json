@@ -1,0 +1,79 @@
+{
+  "axis_points": 213,
+  "exact_budget_frontier": [
+    {
+      "C0_strict_max_integer": 703111,
+      "denominator": 100,
+      "first_ell": 1791,
+      "last_seed_prime": 33703,
+      "relation_allowance": "703112",
+      "seed_prime_list_sha256": "caea5c10321f0fa5fe4d0839f5ea8c2c1b7ebafcb0a8d3183e9f4ab28580b24f",
+      "t": 32041
+    },
+    {
+      "C0_strict_max_integer": 35969,
+      "denominator": 32,
+      "first_ell": 484,
+      "last_seed_prime": 7741,
+      "relation_allowance": "143877/4",
+      "seed_prime_list_sha256": "da6738cc680bb2c68911884afc31e468939789f05579e0042d02598e972d3883",
+      "t": 7290
+    },
+    {
+      "C0_strict_max_integer": 14534,
+      "denominator": 24,
+      "first_ell": 346,
+      "last_seed_prime": 5323,
+      "relation_allowance": "58137/4",
+      "seed_prime_list_sha256": "6a9607730b4f0e151a464a4cb81336fe0a562e4ae1d6786b864b1a9c6ac07cd8",
+      "t": 4959
+    },
+    {
+      "C0_strict_max_integer": 7450,
+      "denominator": 20,
+      "first_ell": 279,
+      "last_seed_prime": 4111,
+      "relation_allowance": "7451",
+      "seed_prime_list_sha256": "7341dc557f56343de63a721565bf9e412901ce180ede8b12855f62edf3140b36",
+      "t": 3864
+    },
+    {
+      "C0_strict_max_integer": 2648,
+      "denominator": 16,
+      "first_ell": 215,
+      "last_seed_prime": 3109,
+      "relation_allowance": "2649",
+      "seed_prime_list_sha256": "acf279be46b78bb5b4f1337ff22449cb69a07a0b176876be4cf8bb46e5523c43",
+      "t": 2862
+    },
+    {
+      "C0_strict_max_integer": 1000,
+      "denominator": 14,
+      "first_ell": 183,
+      "last_seed_prime": 2557,
+      "relation_allowance": "1001",
+      "seed_prime_list_sha256": "bf588989f78332bcb008da280b0d164a8d1c44ea36a72892568b18d02d87f211",
+      "t": 2366
+    },
+    {
+      "C0_strict_max_integer": 370,
+      "denominator": 13,
+      "first_ell": 168,
+      "last_seed_prime": 2293,
+      "relation_allowance": "1481/4",
+      "seed_prime_list_sha256": "51465932b2433312b2c5d0d79cfdf0679a1be641c8bc45a8de684f2dcf14b1cb",
+      "t": 2145
+    }
+  ],
+  "factorial_inequalities": 1199,
+  "finite_kernel_vectors": 19677,
+  "finite_rankin_cases": 234,
+  "overlap_controls": 6,
+  "scope": "Source-specific mathematical seed, class count, fixed finite resource budget; classical relation/Frobenius/GS and field theorem formal inputs remain.",
+  "source_sha256": "62b5de8cacdfbc0f13ae1940aa81659cd233e6945b936612fbeab0ab8ab3d383",
+  "tame_trace_dual_cubics": 216,
+  "weighted_prime_norm_cases": 2223,
+  "weighted_prime_norm_solutions": 61657,
+  "wild_prime_negative_controls": 36,
+  "zero_coefficient_negative": 71
+}

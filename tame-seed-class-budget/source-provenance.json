@@ -1,0 +1,38 @@
+{
+  "primary_manifest": "725c0b27239ad75ea520e834d1df36fe1a16820ebf5d379217ea2e83a0ccfa96",
+  "independent_manifest": "1f59cdbe6c8f29cf135a759ff504dd29b3faaf296c45dcc617a2ece61de7b03d",
+  "public_copies": {
+    "FORMAL-IMPORT-MAP.md": {
+      "public_sha256": "e69fc02a870c6ba0348f6e7a774b322b0eb34278b200a5a40416e40f22d882ef",
+      "scope": "byte identical or LF-only normalization",
+      "source_sha256": "9aa063bd098a393412c2088de14e192b87fea4c6e0be695422bdce2c2bb8a0d3"
+    },
+    "independent-receipt.json": {
+      "public_sha256": "2f1470bbc8797732203727036190aa45f15badb665421385ce6e8ef86f0c002e",
+      "scope": "byte identical or LF-only normalization",
+      "source_sha256": "2f1470bbc8797732203727036190aa45f15badb665421385ce6e8ef86f0c002e"
+    },
+    "paper.pdf": {
+      "public_sha256": "f7c1feb9d4b9a9232500e0cc841a8f81312f170baaf206fa2a38c18e85e9b88f",
+      "scope": "byte identical or LF-only normalization",
+      "source_sha256": "f7c1feb9d4b9a9232500e0cc841a8f81312f170baaf206fa2a38c18e85e9b88f"
+    },
+    "paper.tex": {
+      "public_sha256": "7399f46df227fcd16637272e4b3fff7fd41a97f510eda3e352bba728122cfb97",
+      "scope": "byte identical or LF-only normalization",
+      "source_sha256": "7399f46df227fcd16637272e4b3fff7fd41a97f510eda3e352bba728122cfb97"
+    },
+    "primary-receipt.json": {
+      "public_sha256": "f453252f5066805320c895d8922b62a70654f7f45d12324e22e3a03cd6f8d5cd",
+      "scope": "byte identical or LF-only normalization",
+      "source_sha256": "62524ededf5b351250689addb9bc6c6b614b5aede0aef1669b48d949f3d34250"
+    },
+    "source-pins.json": {
+      "public_sha256": "0c88c7c31e21a078d5485adecc4dc380a425f4629ea38c4a7941aa1be28c08a6",
+      "scope": "byte identical or LF-only normalization",
+      "source_sha256": "8344d132a17463ffb65490e84f3cc0005f277bb2ee05eef0de1155418e5e5c03"
+    }
+  },
+  "scope": "own proof and source-pin metadata, no external raw source or actual C0",
+  "paper_visual_review": "all five pages rendered and visually inspected; reviewed original PDF unchanged"
+}
