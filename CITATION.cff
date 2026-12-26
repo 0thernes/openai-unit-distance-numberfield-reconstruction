@@ -6,11 +6,11 @@ authors:
     given-names: Alexander Stephen
     orcid: "https://orcid.org/0009-0006-8168-9648"
     affiliation: "Independent Researcher, Spokane, Washington, USA"
-version: "0.4.1"
+version: "0.4.2"
 type: software
 license: Apache-2.0
 repository-code: "https://github.com/0thernes/openai-unit-distance-numberfield-reconstruction"
-abstract: "Independent research companion reconstructing OpenAI's May 2026 unit-distance disproof, with exact arithmetic instantiation of Sawin's theorem, scoped norm-shell transfer and cutoff obstruction, and a source-bound audit of Brian Yu's externally checked stronger sequence theorem. Not a new record or independent full Lean reconstruction, and no independent validation of the imported critical-line theorem. Includes a sharpened norm-safe cutoff ceiling and completed independent hosted standard Lean replay of the exact external Yu sequence proof; not an independently authored full May20 formalization. The additive classical relation-rank bound C0=2 is sufficient, with exact strict seed arithmetic; actual prime list and Q remain existential. AI-assisted derivation, code, checking, and typesetting with Alexander Stephen Donahue's research direction and oversight."
+abstract: "Independent research companion reconstructing OpenAI's May 2026 unit-distance disproof, with exact arithmetic instantiation of Sawin's theorem, scoped norm-shell transfer and cutoff obstruction, and a source-bound audit of Brian Yu's externally checked stronger sequence theorem. Not a new record or independent full Lean reconstruction, and no independent validation of the imported critical-line theorem. Includes a sharpened norm-safe cutoff ceiling and completed independent hosted standard Lean replay of the exact external Yu sequence proof; not an independently authored full May20 formalization. The additive classical relation-rank bound C0=2 is sufficient, with exact strict seed arithmetic; actual prime list and Q remain existential. The v0.4.2 companion uses unconditional effective Chebotarev and cubic genus rank to prove a conservative sufficient exponent 1+10^(-163) on unbounded sizes, with no new full Lean proof or actual split-prime list. AI-assisted derivation, code, checking, and typesetting with Alexander Stephen Donahue's research direction and oversight."
 keywords:
   - unit-distance problem
   - algebraic number theory

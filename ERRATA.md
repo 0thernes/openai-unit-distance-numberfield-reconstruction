@@ -15,3 +15,6 @@ The new own tame-inertia and explicit class-budget packet strengthens a mathemat
 ## v0.4.1 relation-rank refinement
 
 The v0.4 statement that its numerical resource choices were conditional on unspecified C0 was accurate at that checkpoint. The new classical source specialization supplies C0=2 sufficient for the actual totally real cubic everywhere-unramified pro-3 case. This is not the actual relation rank or deficiency, and the old tables remain historical. The selected split-prime list and actual Q remain existential; no numerical exponent or new Lean verification is claimed.
+
+## v0.4.2 additive scope clarification
+The v0.4.1 description that no numerical upper bound for Q exists in that packet remains accurate historically. Effective Chebotarev now gives one explicit upper bound, but not an evaluated actual Q or actual q list. The sufficient numerical exponent is distinct from an exact exponent and from the stronger separately replayed external Yu result. Historical papers remain byte-preserved.

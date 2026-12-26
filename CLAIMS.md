@@ -33,3 +33,8 @@ See [scoped proof and receipts](tame-seed-class-budget/README.md). Earlier claim
 | Positive delta>1/[32 ln(64Q²)] | Source-specific sequence theorem with Chebotarev-selected Q existential; not numerical or all-N. No new Lean or record. |
 
 See [exact proof, source pins and review](explicit-relation-rank/README.md). All former evidence preserved; no new DOI.
+
+## v0.4.2 effective Chebotarev and genus
+- Imported unconditional Kadiri--Wong Theorem 1 with discriminant exponent310; no GRH or exceptional-zero assumption. Exact cyclotomic classes, tensor-order discriminant bound, finite strict GS and exponent arithmetic independently reviewed.
+- Source-specific cubic genus rank d<=2(ell-1); exact coinvariant dimension ell-1, abelianization C3^ell and maximal abelian part M. Not actual computation of d.
+- Sufficient exponent 1+10^(-163) on unbounded sizes via original geometric theorem; no actual q list, Q, all-N assertion or new record. Written proof using imported source theorem stack, no independent full Lean.

@@ -2,3 +2,6 @@
 *.pdf binary
 # Preserve exact reviewed relation-rank proof and evidence.
 explicit-relation-rank/** -text
+
+# Preserve exact reviewed effective Chebotarev proof and evidence.
+effective-chebotarev/** -text

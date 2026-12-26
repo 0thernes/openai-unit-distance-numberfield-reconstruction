@@ -1,0 +1,122 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=.86in}
+\setlength{\emergencystretch}{3em}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\title[Effective split-prime budget]{An unconditional effective split-prime budget and explicit positive exponent for the May 20 unit-distance construction}
+\author{Alexander Stephen Donahue}
+\address{Independent Researcher, Spokane, Washington, USA}
+\thanks{ORCID 0009-0006-8168-9648. AI-assisted analytical reconstruction and exact arithmetic audit.}
+\subjclass[2020]{11R29,11R37,11R44,52C10}
+\date{26 December 2026}
+\begin{document}
+\begin{abstract}
+We give explicit upper bounds for the selected split-prime product in the May 20 planar unit-distance construction using the unconditional effective Chebotarev theorem of Kadiri and Wong. One auxiliary cyclotomic field provides many distinct prescribed conjugacy classes without a prime-counting estimate. A standard genus-rank bound, proved directly for the relevant cyclic cubic field, sharpens the degree budget. Combined with previous explicit class and relation estimates and the original geometric transfer, this proves a conservative numerical lower bound for the positive exponent. No individual splitting prime, exact geometric exponent, new record, or Lean proof is claimed.
+\end{abstract}
+\maketitle
+
+\section{The exact source stack}
+The original May 20 proof \cite{source}, Proposition 3.8 and Remark 3.9, constructs a totally real cyclic cubic field $F$, an infinite unramified pro-$3$ quotient with prescribed splitting of $t$ rational primes $q_b$, and an unbounded tower of totally real finite Galois fields. Use the explicit previous analyses \cite{tame,relations}: the first $\ell$ primes $r_i\equiv1\pmod3$ and $R_0=\prod_i r_i$ define the cubic seed with discriminant $R_0^2$; for the maximal everywhere-unramified pro-$3$ group $G$ over $F$, $d=d(G)\ge d_0=\ell-1$ and the Shafarevich--Koch bound gives $r(G)\le d+2$.
+
+Its finite Frattini field $E/F$ satisfies $[E:F]=3^d$. As $F/\mathbb Q$ is Galois and the maximal unramified field is stable under conjugations over $\mathbb Q$, the characteristic Frattini subgroup makes $E/\mathbb Q$ Galois. The field $E$ is totally real: complexification would have a decomposition group of order two, impossible in a $3$-extension. Therefore $T=E(i)$ is already Galois over $\mathbb Q$ and
+\[
+ [T:\mathbb Q]=2\cdot3^{d+1},\qquad
+ \operatorname{rd}(T)\le2R_0^{2/3}.
+\]
+It is unramified at every finite rational prime except possibly $2$ and the $r_i$; every $r_i$ really does ramify because it ramifies in the cubic subfield $F$.
+
+For each prescribed split prime of $T$ avoiding $3R_0$, the source construction kills three Frobenius representatives from the Frattini subgroup. The strict sufficient relation inequality is $4(d_0+2+3t)<d_0^2$. Its positivity of geometric gain uses
+\[
+ H=(64/9)R_0^{4/3},\qquad
+ \gamma=t\log 2-\log H>0.
+\]
+These are the previous independently derived and cited mathematical budgets, not assertions of new formal proofs. In particular $R_0$ is the auxiliary seed product, not the product $Q=\prod_bq_b$ to be bounded here.
+
+\section{Distinct split primes via one cyclotomic auxiliary field}
+\begin{lemma}
+Let $T/\mathbb Q$ be a finite Galois extension unramified at a rational prime $a>3$. If $a-1\ge t+2$, there are $t$ distinct rational primes $q_b\ne3$ splitting completely in $T$ with
+\[
+ q_b\le |\operatorname{disc}(L)|^{310},
+ \qquad L=T\mathbb Q(\zeta_a).
+\]
+All $q_b$ are unramified in $L$.
+\end{lemma}
+\begin{proof}
+Put $C=\mathbb Q(\zeta_a)$, cyclic Galois of degree $a-1$ and totally ramified at $a$. Every nontrivial subfield of $C$ ramifies at $a$, since inertia surjects to the whole Galois quotient. Every subfield of $T$ is unramified at $a$. Hence $T\cap C=\mathbb Q$. Both extensions are Galois, so $L/\mathbb Q$ is Galois with the direct product Galois group and degree $[T:\mathbb Q](a-1)$.
+
+Choose $t$ different nonzero residue classes $b$ modulo $a$, omitting $3$ and $3^{-1}$. The pairs $(1,b)\in\operatorname{Gal}(T/\mathbb Q)\times(\mathbb Z/a)^\times$ are distinct singleton conjugacy classes. Apply Kadiri--Wong \cite{kw}, Theorem 1, to each class for $L/\mathbb Q$. This is the unconditional explicit bound for any Galois extension $L/K$ with $L\ne\mathbb Q$: an unramified degree-one prime of $K$ representing the prescribed class has norm at most $|\operatorname{disc}(L)|^{310}$. With $K=\mathbb Q$ it is an ordinary rational prime. The theorem covers the possible exceptional real zero; no GRH or no-exceptional-zero hypothesis is imposed. The resulting primes have identity component in $T$, and distinct Frobenius components in $C$, so they are distinct and split completely in $T$. Cyclotomic Frobenius is the residue class of the prime under the arithmetic convention, or its inverse under the opposite convention; our two exclusions rule out $3$ in either convention. All primes are unramified in $L$ by the theorem.
+\end{proof}
+
+The tensor products of integral bases of the disjoint fields $T,C$ form an integral basis of the order $\mathcal O_T\mathcal O_C$ inside $L$: linear disjointness gives a rational basis, and products of algebraic integers span a multiplicatively closed full lattice. The trace matrix is the Kronecker product of trace matrices since independent embeddings multiply, giving order discriminant
+\[
+ \operatorname{disc}(T)^{[C:\mathbb Q]}
+ \operatorname{disc}(C)^{[T:\mathbb Q]} .
+\]
+The field discriminant divides the order discriminant (in absolute value by square index). For the prime cyclotomic field, the polynomial $\Phi_a$ power basis has discriminant of absolute value $a^{a-2}$ by the derivative product: at its roots $z\ne1$, $\Phi_a'(z)=az^{a-1}/(z-1)$, with $\prod_{z\ne1}(1-z)=a$. Even without identifying the maximal order this implies $\operatorname{rd}(C)<a$. Consequently
+\[
+ \operatorname{rd}(L)\le \operatorname{rd}(T)\operatorname{rd}(C)
+ <2aR_0^{2/3}.
+\]
+All $q_b$ supplied by the lemma avoid the ramified $r_i$ and $2$, and avoid three by residue choice. Their identity component in $T$ implies $q_b\equiv1\pmod4$ and the original complete splitting and Frattini conditions. Thus they can be used unchanged in the source proof.
+
+\section{Sharper cubic genus rank without an ambiguous-class formula}
+\begin{lemma}
+For this cyclic cubic seed ramified at precisely $\ell$ finite primes,
+$\ell-1\le d\le2(\ell-1)$.
+\end{lemma}
+\begin{proof}
+The lower bound is the seed elementary abelian unramified quotient. For the upper bound, write $V=\operatorname{Gal}(E/F)$, an $\mathbf F_3$-vector space of dimension $d$. Class field theory identifies it equivariantly with the ideal class group modulo cubes (equivalently the $3$-primary part modulo cubes). The action of a generator $\sigma$ of $\operatorname{Gal}(F/\mathbb Q)$ satisfies $1+\sigma+\sigma^2=0$ on the class group: the product of the conjugates of a fractional ideal is the extension of its ideal norm to $\mathbb Q$, which is principal. Modulo three this says $(\sigma-1)^2=0$ on $V$.
+
+Choose any seed ramified prime $r_i$. Since $E/F$ is unramified and $F/\mathbb Q$ is totally ramified of degree three there, its inertia in $E/\mathbb Q$ has order three and maps isomorphically to $\operatorname{Gal}(F/\mathbb Q)$. This splits the group extension, so $\operatorname{Gal}(E/\mathbb Q)\cong V\rtimes C_3$. Its commutator subgroup is $(\sigma-1)V$ because both factors are abelian and the mixed commutators generate exactly this image. Its abelianization is $(V/(\sigma-1)V)\times C_3$, elementary abelian.
+
+In this abelianization, each ramified rational prime contributes an inertia image generated by at most one element of order three; all conjugate inertia groups have the same image. The quotient by the subgroup generated by these $\ell$ images corresponds to a finite abelian extension of $\mathbb Q$ unramified at every finite prime; it is also totally real (as a subfield of $E$). A nontrivial number field of degree over one has absolute discriminant greater than one by Minkowski's theorem, so this quotient must be trivial. Hence the abelianization dimension is at most $\ell$. Putting $A=\sigma-1$, we obtain $\dim(V/AV)\le\ell-1$. From $A^2=0$ we have $\operatorname{im}A\subset\ker A$, so $\operatorname{rank} A\le\dim V-\operatorname{rank} A$ and finally $d\le2\dim(V/AV)\le2(\ell-1)$.
+\end{proof}
+This is the familiar cyclic cubic genus-rank bound (compare Gras \cite{gras}, \S2.3, maximal $p$-rank $(p-1)(N-1)$ for degree-$p$ cyclic subfamily), proved here by the actual source seed's inertia and module structure. It does not assert that the true rank attains its upper bound. As a fallback we also retain the more conservative class-number rank bound $d\le1865$ of \cite{relations} for $\ell=157$.
+
+\section{Exact numerical constants}
+\begin{theorem}
+Using only the cited unconditional theorem stack and the original geometric transfer, there is an explicit positive exponent greater than $10^{-164}$ for the initial seed of 157 primes. An alternative seed of 158 primes gives a sufficient exponent greater than $10^{-163}$. Thus there exist arbitrarily large $n$ admitting planar sets with at least $n^{1+10^{-163}}$ unit distances. The constants are deliberately conservative, not optimal.
+\end{theorem}
+\begin{proof}
+For $\ell=157$ the previous verified parameters are $r_\ell=2137$, $d_0=156$, $t=1975$, $R_0<2^{1479}$ and $\gamma>1/4$. Choose $a=1979$, prime and two modulo three, hence not ramified in $T$. Since $2a<2^{12}$, $\operatorname{rd}(L)<2^{998}$. Using either rank upper $d_{\max}=1865$ (fallback) or $312$ (genus), set
+\[
+ S=1975\cdot310\cdot998\cdot3956\,3^{d_{\max}+1}.
+\]
+Then the lemma and degree/discriminant bounds give $Q<2^S$. The already certified radius $R=16$ in the geometric proof satisfies its overlap requirement. Its Remark 3.9 gives $B=2\log(4RQ^2)$ and $\delta=\gamma/(4B)$, with natural logarithms, hence
+\[
+ \delta>\frac{1}{32\log(64Q^2)}
+ >\frac{1}{32(6+2S)} .
+\]
+The final inequality uses $\log 2<1$. The exact integer comparisons in the verifier give respectively $32(6+2S)<10^{905}$ and $<10^{164}$ for the two rank bounds. No exponent or very large discriminant is materialized; integers describing logarithmic bounds suffice.
+
+For a modest further sharpening choose $\ell=158$, $r_\ell=2143$, $d_0=157$, $t=2001$. Then $4(d_0+2+3t)=24648<24649=d_0^2$. With the new seed product $R_0<2^{1490}$, independent exact arithmetic gives
+\[
+ 729\,2^{3t}>2^{34}262144R_0^4,
+ \qquad \gamma> (34/3)\log2>68/9,
+\]
+using $\log2>2/3$ from the elementary log inequality $\log x\ge2(x-1)/(x+1)$, strict for $x>1$. In particular $R=1$ satisfies the geometric overlap estimate $\log\rho_R\ge-2/R>-\gamma/2$. Choose prime $a=2027\equiv2\pmod3$, with $a-1\ge t+2$ and $\operatorname{rd}(L)<2^{1006}$. Genus rank gives $d\le314$, and put
+\[
+ S'=2001\cdot310\cdot1006\cdot4052\,3^{315}.
+\]
+As above $Q<2^{S'}$. We use $\log2<7/10$ (the sum of the first five terms of $e^{7/10}$ is greater than two) and obtain
+\[
+ \delta=\frac{\gamma}{8\log(4Q^2)}
+ >\frac{85}{63(2+2S')}>10^{-163}.
+\]
+The last comparison is exact integer arithmetic. The original Theorem 2.3 and Remark 3.9 give the required sets along an unbounded sequence of sizes, so replacing their strictly larger exponent by $10^{-163}$ is valid for that sequence. We do not infer all-$n$ behavior, an optimum, or priority.
+\end{proof}
+
+\section*{Limits and reproducibility}
+\raggedright
+The source-dependent construction still imports local/cyclotomic theory, class field theory, Shafarevich--Koch, Golod--Shafarevich, effective Chebotarev and the original geometric theorem. The bound uses established unconditional theorems. We have not formalized the full proof or computed the Frattini field, chosen primes, or their product $Q$. Our exact integer verifier binds the previous packet, both author preprints and the finite parameter inequalities. No GRH, no guessed least-prime constant, and no assumed exceptional-zero absence. This makes the implicit positive bound explicit within this reconstruction; no claim against stronger known results.
+
+\begin{thebibliography}{9}
+\bibitem{source} OpenAI, \emph{Planar Point Sets with Many Unit Distances}, 20 May 2026, Theorem 2.3, Props.~3.3--3.8, Remark 3.9. \href{https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf}{Official paper}.
+\bibitem{tame} A. S. Donahue, \emph{Tame inertia, an explicit class-number bound, and exact field-budget gates in the May 2026 unit-distance construction}, independent reconstruction, 26 December 2026.
+\bibitem{relations} A. S. Donahue, \emph{An explicit relation-rank budget for the May 20 planar unit-distance field construction}, independent reconstruction, 26 December 2026.
+\bibitem{kw} H. Kadiri and P.-J. Wong (appendix A. Fiori), \emph{Primes in the Chebotarev density theorem for all number fields}, J. Number Theory 241 (2022), 700--737, \href{https://doi.org/10.1016/j.jnt.2022.03.012}{doi:10.1016/j.jnt.2022.03.012}; \href{https://arxiv.org/abs/2105.14181v2}{author preprint v2}, Theorem 1, p.~1.
+\bibitem{gras} G. Gras, \emph{Genus theory and $\epsilon$-conjectures on $p$-class groups}, J. Number Theory 207 (2020), 423--459, \href{https://doi.org/10.1016/j.jnt.2019.07.008}{doi:10.1016/j.jnt.2019.07.008}; \href{https://arxiv.org/abs/1903.02922}{author preprint}, \S2.3, proof of Theorem 2.5.
+\end{thebibliography}
+\end{document}

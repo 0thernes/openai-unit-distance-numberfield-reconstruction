@@ -1,0 +1,37 @@
+{
+  "primary": {
+    "manifest_sha256": "990c1c189eb03ba8c622ac8b7144198e36d4724c8e59411ffdac7559412124b6",
+    "members": {
+      "paper.pdf": "e4477fd5dd1f4d70bbe99344a2e583ab7c8b59c24deb1c13d5ffb0e559084fca",
+      "paper.tex": "16d45ed7329ff54ff886cba068299858bbe30ed93d4ca6d76b4847cd5792d248",
+      "README.md": "04c64f9c178f1236613a427e732b1a8dc5784d0255c1e1c66342033dde17969b",
+      "result.json": "c284b099963b7515e09454b80ad0d67a5158fc28bb0688172b47a2b572f5976c",
+      "review-contact.png": "9d26e9f4d6233fe7f243e27364314fb79c76c6e8c29357943747ed48226f0652",
+      "tex.log": "e39e8fb687f5b1f966bf479b86e7c65566c93aec9e00feb77560a715163be7cf",
+      "verify.py": "6538d73030c63e24d0be7e6150a6e6f917e8bfce9909fe471f6ef303b415d07c"
+    }
+  },
+  "independent": {
+    "manifest_sha256": "83c6abb93e3315f44ad695913dfefe7d539c1614d4114c00548f615885e0b1cb",
+    "members": {
+      "README.md": "a7292e1a6ff362416016eb4f0c5649059b5ea7298f51f9970b661256e6b83cdf",
+      "result.json": "f8067b1f4f6557645d39e7b3bf7847de2cba10ad8af59239d4969aed4ae57f24",
+      "verify.py": "8d4bf0c2b34e71c27bcb86c7578f189bca69721e5be2070e73a7cfd4b2389b75"
+    }
+  },
+  "editorial": {
+    "verify-primary.py": "Private predecessor path traversal replaced by exact pinned receipt; arithmetic and optional citation checks unchanged.",
+    "verify-independent.py": "Private five-packet path traversal replaced by exact 29-member historical receipt and portable primary receipt; arithmetic and optional citation checks unchanged; receipt citation_bytes_verified is historical, not a default local network check.",
+    "omitted": "Private contact sheet, TeX log, raw external PDFs and private path names omitted. Own proof, original receipt JSON and independent review bytes unchanged.",
+    "paper.tex": "Two trailing whitespace sequences stripped on lines3 and111 solely for git diff --check; unchanged mathematics and typesetting, original PDF retained. Original and staged source SHA are pinned."
+  },
+  "public_sha256": {
+    "paper.tex": "5892c3bba731bd7c4800974e98990bb9baf68e8be13963a87eadaad76a3248d7",
+    "paper.pdf": "e4477fd5dd1f4d70bbe99344a2e583ab7c8b59c24deb1c13d5ffb0e559084fca",
+    "INDEPENDENT-REVIEW.md": "a7292e1a6ff362416016eb4f0c5649059b5ea7298f51f9970b661256e6b83cdf",
+    "primary-receipt.json": "c284b099963b7515e09454b80ad0d67a5158fc28bb0688172b47a2b572f5976c",
+    "independent-receipt.json": "f8067b1f4f6557645d39e7b3bf7847de2cba10ad8af59239d4969aed4ae57f24",
+    "verify-primary.py": "d80a18f38daf013c18c22f8050a84f339596bf9702f55c9e842acfb0bf022e44",
+    "verify-independent.py": "e2f956c73733892e5e053f58f04d700c620d2b29157f5ae77d3affd80fb67c58"
+  }
+}
