@@ -9,8 +9,8 @@
       "affiliation": "Independent Researcher, Spokane, Washington, USA"
     }
   ],
-  "description": "Independent AI-assisted research companion to the May 2026 OpenAI unit-distance conjecture disproof, with source-bound mathematical exposition, an independently instantiated Sawin arithmetic criterion, scoped norm-shell progression-free transfer and cutoff obstruction, and exact provenance audit of Brian Yu’s stronger externally verified sequence theorem (exponent 1.048048). Supports exact finite arithmetic and source-byte verification, not a new independent full Lean proof, new unit-distance record, or independent validation of the imported universal critical-line theorem. Original materials are licensed Apache-2.0; upstream authors and third-party terms remain separate. The v0.3 additive package sharpens the previous norm-safe modulus ceiling to ln6/ln16 and adds a manual hosted replay workflow with static source preflight only; no hosted or independent full Lean replay has been executed.",
-  "version": "0.3.0",
+  "description": "Independent AI-assisted research companion to the May 2026 OpenAI unit-distance conjecture disproof, with source-bound mathematical exposition, an independently instantiated Sawin arithmetic criterion, scoped norm-shell progression-free transfer and cutoff obstruction, and exact provenance audit of Brian Yu’s stronger externally verified sequence theorem (exponent 1.048048). Supports exact finite arithmetic and source-byte verification, not a new independent full Lean proof, new unit-distance record, or independent validation of the imported universal critical-line theorem. Original materials are licensed Apache-2.0; upstream authors and third-party terms remain separate. The v0.3 additive package sharpens the previous norm-safe modulus ceiling to ln6/ln16 and adds a manual hosted replay workflow. The v0.3.1 receipt records the completed independent hosted standard Lean replay of exact external Brian Yu source at exponent 1.048048, including fresh Solution and Challenge-header wrapper. It is not an independently authored original May20 full Lean formalization.",
+  "version": "0.3.1",
   "keywords": [
     "unit-distance problem",
     "number fields",
@@ -49,6 +49,11 @@
       "identifier": "10.5281/zenodo.25645245",
       "relation": "isNewVersionOf",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/0thernes/openai-unit-distance-numberfield-reconstruction/actions/runs/51884265339",
+      "relation": "references",
+      "scheme": "url"
     }
   ],
   "license": "Apache-2.0",

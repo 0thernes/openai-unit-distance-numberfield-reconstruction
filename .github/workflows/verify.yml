@@ -19,3 +19,5 @@ jobs:
         run: python -B verify-norm-shell.py
       - name: Replay sharper cutoff exact arithmetic comparisons
         run: python -B norm-cutoff-sharp/verify.py
+      - name: Verify archived completed hosted replay receipt
+        run: python -B hosted-replay-result/verify.py

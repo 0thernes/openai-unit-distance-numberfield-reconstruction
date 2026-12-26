@@ -1,0 +1,156 @@
+{
+  "artifact": {
+    "id": 17898343890,
+    "member_hashes": {
+      "axioms.log": "e1e64168cc9993892555f2c61abacc4c249da43762d5829ddac52bf22dc84c24",
+      "build-time.txt": "68d718bda2da5e24b2b1cc7e79525177adef0cb118e7986857e8adad716939f5",
+      "build.log": "d118625ee772c872bab123653a3594dc2ce3bbf6450874ac7639b1caa343e475",
+      "cache-time.txt": "118c3507cd5690c4b64fbccc8aac75302182beb9db596bea922238c9184ff70a",
+      "cache.log": "86ff73a10a1744cb0c0ffd07a0e4744a4befb6ee07b40a8c64009e265d36afd7",
+      "conclusion.txt": "21094ec60890a1301301a579ff368598610c68a28bceb88e2ae8e548bd69fb3d",
+      "dependency-pins.json": "dd054611c30b93dbc74d7c51b8a0a97c0a78e0928e3b83a0b27ab1999c37be8d",
+      "final-status.txt": "b8cb048708de8b88dda89801a2f8bd424f44d62795946ff06ad08326a279d585",
+      "fresh-time.txt": "6cabda3b5a8ca33517e6ecd51e038182b3ad76646485eb86dc6360ed10f21ee1",
+      "fresh.log": "021d67f6b7dea2f65249086df5ff833c8d26cb7bd1997400e2fe4b46d1397647",
+      "lean-version.txt": "354b3390ea25076466a12dd43a6b7a7a6b3295d5a003af3f97e599d9b30f497d",
+      "named-axioms.json": "863a17683866503c0fe309b07f6d62725bb312be56a576d82a5ead9424292773",
+      "runner.txt": "985bb8ee3c82dc62f6aaa71682e23a72e3c798e28bef7f96de851c4fcb920c7b",
+      "source-pin.json": "46f9405e59b9ed04574176570aa5efa21ee1e8e3aba4ab319e4eed2469e5e950",
+      "wrapper-time.txt": "9f29649c9c3bcdfd8144ef6ce843e10c0236931f1b7a0649e8bb4fdf07014539"
+    },
+    "name": "yu-sequence-replay-51884265339-1",
+    "sha256": "7fd60c465a0686415e43672bcfd5e7f6f5f5a7845b0d984ac7d52f737fb154be",
+    "size_bytes": 129887
+  },
+  "build_jobs": 12937,
+  "dependencies": [
+    {
+      "expected_and_actual": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+      "name": "mathlib"
+    },
+    {
+      "expected_and_actual": "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912",
+      "name": "plausible"
+    },
+    {
+      "expected_and_actual": "95e037bfdc31d3916ac615446847fb01960e2719",
+      "name": "LeanSearchClient"
+    },
+    {
+      "expected_and_actual": "10930f8138f0462dbd744a91fc03a16fae0e046f",
+      "name": "importGraph"
+    },
+    {
+      "expected_and_actual": "4c70ac059693669e5756e32a7a94b57ee1e99dc5",
+      "name": "proofwidgets"
+    },
+    {
+      "expected_and_actual": "75d936c7af167cc93fac0d31237682fc2204591d",
+      "name": "aesop"
+    },
+    {
+      "expected_and_actual": "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334",
+      "name": "Qq"
+    },
+    {
+      "expected_and_actual": "ed9b316aabe389fec1ef43c3326ab48c7e59be42",
+      "name": "batteries"
+    },
+    {
+      "expected_and_actual": "2842b9871b04862f944c032e34052cb9448ccb71",
+      "name": "Cli"
+    }
+  ],
+  "exact_challenge_identity": true,
+  "external_sequence_exponent": "1048048/1000000",
+  "final_status": {
+    "exit": 0,
+    "utc": "2026-12-26T07:10:18Z"
+  },
+  "independent_archive_tree_all_blobs_match": 4091,
+  "job": {
+    "all_steps_success": true,
+    "conclusion": "success",
+    "id": 160410645816,
+    "status": "completed"
+  },
+  "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+  "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "local_source_tree_json_sha256": "6d1903cdf7acf77ff8ca93b8adf4e9634a1e9d9778b359703bc2d38586b4b6f7",
+  "named_axioms": {
+    "AuditReplay.same_challenge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PlanarUnitDistance84.sequence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UnitDistance.BinaryTower.online": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UnitDistance.unit_distance_limsup_1048048": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "repo": "0thernes/openai-unit-distance-numberfield-reconstruction",
+  "run": {
+    "attempt": 1,
+    "conclusion": "success",
+    "createdAt": "2026-12-26T02:30:31Z",
+    "headSha": "c20371542d6fd710a73cd1512fb24f1f542b3c03",
+    "status": "completed",
+    "updatedAt": "2026-12-26T07:10:28Z",
+    "url": "https://github.com/0thernes/openai-unit-distance-numberfield-reconstruction/actions/runs/51884265339",
+    "workflowName": "Manual pinned Yu sequence replay"
+  },
+  "scope": "Independent hosted kernel replay of exact external Brian Yu theorem, not original May20 independent Lean reconstruction or entire Palomar harness. Raw archive, proof objects, logs and upstream source not redistributed.",
+  "sequence_scope": "there exists unbounded finite complex point set size sequence, unordered unit-distance count divided by size^exponent tends to infinity; no intervening all-N or optimality claim",
+  "source_pin": {
+    "archive_sha256": "cb034610e3660121f0a6d0cacff6b48f57dec58e474f06f58842224b7e2b4661",
+    "challenge_header_sha256": "9d5814780814fa1631127a2bbd4008f4d540264045ff2b8b5c1ff2541e9a4389",
+    "exact_files": {
+      "Challenge.lean": "e07929e244b3d4dbe2fdf65844314e4ef5b4e035fc9287d4e4fbefa1385674b5",
+      "Solution.lean": "31c3fd434054bd1048adfe3885a7387f66a08123bfbd74f2bc189d65ba151684",
+      "comparator.json": "e829d42655d9947952288fbb43b3f0dfda2c2479bc23d239d4b81d85286cb0e7",
+      "lake-manifest.json": "66e692fad41bf0fb95f43659f47145ca4b1aed36100d15e6d5c1f425049e7b47"
+    },
+    "git_tree_blobs": 4091,
+    "source_commit": "8c5d817589d5ce0c64b8577347da6f4b0590650c",
+    "wrapper_sha256": "3ce98ebcef4a4acf1f8d8eee961e94e37c0c917a9c58d3bd49f930e38d097735"
+  },
+  "stage_times": {
+    "build": {
+      "command": "timeout 200m lake build Challenge Solution",
+      "elapsed": "2:43:44",
+      "exit": 0
+    },
+    "cache": {
+      "command": "timeout 80m lake exe cache get",
+      "elapsed": "1:17.54",
+      "exit": 0
+    },
+    "fresh": {
+      "command": "timeout 150m lake env leanchecker --fresh -v Solution",
+      "elapsed": "1:54:15",
+      "exit": 0
+    },
+    "wrapper": {
+      "command": "timeout 10m lake env lean AuditReplay.lean",
+      "elapsed": "0:08.90",
+      "exit": 0
+    }
+  },
+  "workflow_commit": "c20371542d6fd710a73cd1512fb24f1f542b3c03",
+  "workflow_files": {
+    ".github/workflows/unit-distance-hosted-replay.yml": "fef6a956861caf6b49d298ad18ece675638f4e83ce3c405549c8a580dd6036da",
+    "hosted-replay/hosted-preflight.py": "5620c087747765d935d92986be007124bb2dd10569834409f2e9d199d9a1470a",
+    "hosted-replay/hosted-replay.sh": "b6fe17eafeff432ab889a553a274bdf984ec07ffbc7b6a016041eee5f0364f9c"
+  }
+}
