@@ -1,16 +1,51 @@
 {
-  "title": "The May 2026 planar unit-distance construction: audited reconstruction and norm-shell transfer",
+  "title": "The May 2026 planar unit-distance construction: audited reconstruction, norm-shell transfer, and stronger formal sequence provenance",
   "upload_type": "publication",
   "publication_type": "preprint",
   "creators": [
-    {"name": "Donahue, Alexander Stephen", "orcid": "0009-0006-8168-9648"}
+    {
+      "name": "Donahue, Alexander Stephen",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA"
+    }
   ],
-  "description": "Independent AI-assisted research companion reconstructing the May 2026 OpenAI unit-distance conjecture disproof, citing the human-verified exposition and Sawin's quantitative refinement. Reproduces and independently instantiates Sawin's arithmetic criterion, but gives no record or proof of the class-field machinery. Establishes a separately derived scoped norm-shell transfer and cutoff obstruction for integer three-term progression-free sets. Contains portable exact data and supporting Lean arithmetic. Draft metadata only; no DOI or deposit has been issued.",
-  "version": "0.1.0-draft",
-  "keywords": ["unit-distance problem", "number fields", "Erdős problem 90", "arithmetic progressions", "exact certificates", "Lean"],
+  "description": "Independent AI-assisted research companion to the May 2026 OpenAI unit-distance conjecture disproof, with source-bound mathematical exposition, an independently instantiated Sawin arithmetic criterion, scoped norm-shell progression-free transfer and cutoff obstruction, and exact provenance audit of Brian Yu’s stronger externally verified sequence theorem (exponent 1.048048). Supports exact finite arithmetic and source-byte verification, not a new independent full Lean proof, new unit-distance record, or independent validation of the imported universal critical-line theorem. Original materials are licensed Apache-2.0; upstream authors and third-party terms remain separate.",
+  "version": "0.2.0",
+  "keywords": [
+    "unit-distance problem",
+    "number fields",
+    "Erdős problem 90",
+    "arithmetic progressions",
+    "exact certificates",
+    "Lean"
+  ],
   "related_identifiers": [
-    {"identifier": "10.48550/arXiv.2605.20695", "relation": "references", "scheme": "doi"},
-    {"identifier": "10.48550/arXiv.2605.20579", "relation": "references", "scheme": "doi"},
-    {"identifier": "10.48550/arXiv.2606.03419", "relation": "references", "scheme": "doi"}
-  ]
+    {
+      "identifier": "10.48550/arXiv.2605.20695",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2605.20579",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2606.03419",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/spiderduckpig/planar-unit-distances-1048048/tree/8c5d817589d5ce0c64b8577347da6f4b0590650c",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49733752052",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open"
 }

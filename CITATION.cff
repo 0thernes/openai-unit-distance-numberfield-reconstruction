@@ -1,16 +1,20 @@
 cff-version: 1.2.0
-message: "Please cite this independent reconstruction and its evidence boundary when referring to the original companion calculations or norm-shell transfer."
-title: "The May 2026 planar unit-distance construction: audited reconstruction and norm-shell transfer"
+message: "Please cite this independent companion and its evidence boundary when referring to its calculations, scoped norm-shell transfer, or source audit. Cite the original authors for their mathematical proofs."
+title: "The May 2026 planar unit-distance construction: audited reconstruction, norm-shell transfer, and stronger formal sequence provenance"
 authors:
   - family-names: Donahue
     given-names: Alexander Stephen
     orcid: "https://orcid.org/0009-0006-8168-9648"
-version: "0.1.0-draft"
+    affiliation: "Independent Researcher, Spokane, Washington, USA"
+version: "0.2.0"
 type: software
-abstract: "An independent audited reconstruction of OpenAI's May 2026 unit-distance conjecture disproof, with a reproduced and independent finite certificate in Sawin's framework, a scoped norm-shell progression-free transfer and exact arithmetic checks. Not a record, not an independent proof of the class-field-tower ingredients, and not an Erdős 142 solution. AI-assisted derivation, code, checking, and writing with Alexander Stephen Donahue's research direction and oversight."
+license: Apache-2.0
+repository-code: "https://github.com/0thernes/openai-unit-distance-numberfield-reconstruction"
+abstract: "Independent research companion reconstructing OpenAI's May 2026 unit-distance disproof, with exact arithmetic instantiation of Sawin's theorem, scoped norm-shell transfer and cutoff obstruction, and a source-bound audit of Brian Yu's externally checked stronger sequence theorem. Not a new record or independent full Lean reconstruction, and no independent validation of the imported critical-line theorem. AI-assisted derivation, code, checking, and typesetting with Alexander Stephen Donahue's research direction and oversight."
 keywords:
   - unit-distance problem
   - algebraic number theory
   - Golod-Shafarevich
   - arithmetic progressions
+  - formal verification provenance
   - exact arithmetic

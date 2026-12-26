@@ -1,0 +1,162 @@
+{
+  "receipt_source": "PalomarRegistry/PalomarSubmission/actions/runs/49733752052",
+  "run_status": "completed",
+  "run_conclusion": "success",
+  "pipeline_commit": "371b10270cd842146ac1d535cfa756092da526ff",
+  "artifact_id": 16977062794,
+  "artifact_name": "mechanical-report-49hxqe6z3n1v",
+  "artifact_zip_sha256": "ec048da08d2a1c261d795cede60561329343908c45bba80470081408a87d11f5",
+  "mechanical_report_sha256": "dfd72c6d4a730af254f0b10e9df337258f38607e94595a5c5cbc7c232df4b5e3",
+  "source": {
+    "bytes": 59434112,
+    "commit": "8c5d817589d5ce0c64b8577347da6f4b0590650c",
+    "repository": "spiderduckpig/planar-unit-distances-1048048",
+    "repository_url": "https://github.com/spiderduckpig/planar-unit-distances-1048048",
+    "tree_url": "https://github.com/spiderduckpig/planar-unit-distances-1048048/tree/8c5d817589d5ce0c64b8577347da6f4b0590650c"
+  },
+  "checked_at": "2026-12-16T08:30:29Z",
+  "status": "pass",
+  "source_requirements": {
+    "files_checked": 4005,
+    "header_parser": "lean --deps-json",
+    "maximum_lines": 10000,
+    "module_required": true,
+    "schema_version": 1
+  },
+  "challenge": {
+    "bytes": 1382,
+    "canonical_olean_sha256": "7d1f3bb1794bb2772ed18d3a7c87111fb76a18aa5e83339cacabe8d79fa73477",
+    "direct_imports": [
+      "Mathlib.Analysis.CStarAlgebra.Classes",
+      "Mathlib.Analysis.Complex.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "Mathlib.Data.Finset.Prod",
+      "Mathlib.Order.Filter.AtTopBot.Tendsto"
+    ],
+    "lines": 36,
+    "module": "Challenge",
+    "path": "Challenge.lean",
+    "sha256": "e07929e244b3d4dbe2fdf65844314e4ef5b4e035fc9287d4e4fbefa1385674b5",
+    "transitive_source_count": 6,
+    "trust_level": "high"
+  },
+  "solution": {
+    "module": "Solution",
+    "path": "Solution.lean",
+    "sha256": "31c3fd434054bd1048adfe3885a7387f66a08123bfbd74f2bc189d65ba151684"
+  },
+  "comparator": {
+    "challenge_module": "Challenge",
+    "definition_names": [],
+    "path": "comparator.json",
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "sha256": "e829d42655d9947952288fbb43b3f0dfda2c2479bc23d239d4b81d85286cb0e7",
+    "solution_module": "Solution",
+    "theorem_names": [
+      "PlanarUnitDistance84.sequence"
+    ]
+  },
+  "compiler_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+  "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "project_dependencies": [
+    {
+      "name": "mathlib",
+      "repository": "leanprover-community/mathlib4",
+      "revision": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+      "url": "https://github.com/leanprover-community/mathlib4.git"
+    },
+    {
+      "name": "plausible",
+      "repository": "leanprover-community/plausible",
+      "revision": "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912",
+      "url": "https://github.com/leanprover-community/plausible"
+    },
+    {
+      "name": "LeanSearchClient",
+      "repository": "leanprover-community/LeanSearchClient",
+      "revision": "95e037bfdc31d3916ac615446847fb01960e2719",
+      "url": "https://github.com/leanprover-community/LeanSearchClient"
+    },
+    {
+      "name": "importGraph",
+      "repository": "leanprover-community/import-graph",
+      "revision": "10930f8138f0462dbd744a91fc03a16fae0e046f",
+      "url": "https://github.com/leanprover-community/import-graph"
+    },
+    {
+      "name": "proofwidgets",
+      "repository": "leanprover-community/ProofWidgets4",
+      "revision": "4c70ac059693669e5756e32a7a94b57ee1e99dc5",
+      "url": "https://github.com/leanprover-community/ProofWidgets4"
+    },
+    {
+      "name": "aesop",
+      "repository": "leanprover-community/aesop",
+      "revision": "75d936c7af167cc93fac0d31237682fc2204591d",
+      "url": "https://github.com/leanprover-community/aesop"
+    },
+    {
+      "name": "Qq",
+      "repository": "leanprover-community/quote4",
+      "revision": "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334",
+      "url": "https://github.com/leanprover-community/quote4"
+    },
+    {
+      "name": "batteries",
+      "repository": "leanprover-community/batteries",
+      "revision": "ed9b316aabe389fec1ef43c3326ab48c7e59be42",
+      "url": "https://github.com/leanprover-community/batteries"
+    },
+    {
+      "name": "Cli",
+      "repository": "leanprover/lean4-cli",
+      "revision": "2842b9871b04862f944c032e34052cb9448ccb71",
+      "url": "https://github.com/leanprover/lean4-cli"
+    }
+  ],
+  "config_receipt": {
+    "lake_manifest": {
+      "path": "lake-manifest.json",
+      "sha256": "66e692fad41bf0fb95f43659f47145ca4b1aed36100d15e6d5c1f425049e7b47"
+    },
+    "lakefile": {
+      "format": "toml",
+      "path": "lakefile.toml",
+      "sha256": "3027b93d4fe011df6633ac28beb4fe2239a39a1c220422f30ad226c2c3173b56"
+    },
+    "formalization": {
+      "automation_method_count": 1,
+      "path": "formalization.yaml",
+      "project_name": "A lower bound of 1.048048 for the planar unit-distance exponent",
+      "review_status": "machine-checked",
+      "sha256": "e494ed64185373ed58f38d7ace35f3fe69ee18528ac487c56455271f9f625009",
+      "source_count": 4
+    }
+  },
+  "kernel_attempts": [
+    {
+      "budget_seconds": 3600,
+      "detail": "con-ron: accepted 178537 declarations (--verified)",
+      "exit_code": 0,
+      "name": "con-ron",
+      "reason": "complete",
+      "status": "accepted"
+    },
+    {
+      "budget_seconds": 1800,
+      "detail": "worker resource ceiling reached while running nanoda_bin (exit 137, result oom-kill)",
+      "exit_code": null,
+      "name": "nanoda",
+      "reason": "capacity",
+      "status": "failed"
+    }
+  ],
+  "lean_default_kernel_accepts": true,
+  "warnings": [
+    "advisory NanoDa could not check the proof (failed: capacity); this is not a rejection, and retrying will not change it. Lean's kernel and con-ron accepted."
+  ]
+}

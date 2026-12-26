@@ -1,0 +1,87 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue,citecolor=blue]{hyperref}
+\setlength{\emergencystretch}{3em}
+\newtheorem{proposition}{Proposition}
+\title[Source audit of the 1.048048 theorem]{An immutable-source audit of the formal planar unit-distance exponent 1.048048}
+\author{Alexander Stephen Donahue}
+\address{Independent Researcher, Spokane, Washington, USA}
+\subjclass[2020]{52C10, 11R42, 03B35}
+\keywords{Unit distances, formal verification, source provenance, Dedekind zeta function, Lean 4}
+\thanks{Independent source and certificate audit with AI assistance from ChatGPT/Dot in checking, derivation, code and typesetting; not a new mathematical proof of the upstream theorem. ORCID: \href{https://orcid.org/0009-0006-8168-9648}{0009-0006-8168-9648}.}
+\date{26 December 2026}
+\begin{document}
+\begin{abstract}
+We audit Brian Yu's registered formal sequence theorem for planar unit distances at exponent $1.048048$. We match the exact source tree, comparator statement, published mechanical verification receipt, and the original and ported source-blob identities of the analytic input. We then give the direct deduction of the May 2026 Erd\H{o}s unit-distance conjecture's negative resolution. This appendix records independent source-byte verification, not a new Lean kernel run or an independent mathematical verification of the upstream critical-line proof.
+\end{abstract}
+\maketitle
+
+\section{Preliminaries and the registered sequence statement}
+Let $P$ be a finite set in the Euclidean plane and let $u(P)$ be the number of unordered pairs of distinct points of $P$ at distance one. Let $u(n)$ be the maximum over sets of size $n$. The formal theorem \texttt{PlanarUnitDistance84.sequence} in Yu's pinned repository \cite{yu} states that there exists a sequence $U_j$ of finite sets of complex numbers such that
+\[
+ n_j=|U_j|\longrightarrow\infty,
+ \qquad
+ \frac{u(U_j)}{n_j^{1048048/1000000}}\longrightarrow\infty.
+\]
+The comparator challenge uses Mathlib alone and the solution has the same literal statement. Its pair-count expression is the cardinality of the ordered filtered product divided by two; distance one excludes a diagonal pair. The pinned auxiliary source proves conversion to real-coordinate pairs in the symmetric square, equality with the Euclidean metric and exact attainment of the finite-size maximum. The accompanying theorem \texttt{UnitDistance.unit\_distance\_limsup\_1048048} therefore states that
+\[
+ \limsup_{n\to\infty}\frac{\log u(n)}{\log n}\ge1.048048.
+\]
+The sequence theorem is the sole registered comparator target in the verification receipt reviewed below. The limsup theorem is a separate declaration present in the same source graph.
+
+\section{Proof of the implication to May's conjecture}
+\begin{proposition}
+Yu's registered sequence theorem implies the negative resolution of the May 2026 unit-distance conjecture: for every $C>0$ and every integer $N_0$, there exists $n\ge N_0$ with $u(n)>n^{1+C/\log\log n}$.
+\end{proposition}
+\begin{proof}
+Let $\epsilon=3003/62500>0$, so that $1048048/1000000=1+\epsilon$. Since the normalized count tends to infinity, eventually $u(U_j)>n_j^{1+\epsilon}$. Given $C$ and $N_0$, choose a sufficiently late $j$ with $n_j\ge N_0$, $n_j>e$, and $\log\log n_j>C/\epsilon$. Then
+\[
+ u(n_j)\ge u(U_j)>n_j^{1+\epsilon}>
+ n_j^{1+C/\log\log n_j}.
+\]
+This contradicts every eventual bound of the conjectured form, as asserted.
+\end{proof}
+
+This consequence also excludes $u(n)=n^{1+o(1)}$. It does not prove a bound at every size, determine the exact extremal exponent, or establish a result on Erd\H{o}s's problem \#142. It is an ordinary mathematical deduction; no separate formal wrapper has been executed in this audit.
+
+\section{Lean formalization architecture and exact verification receipts}
+The source is the immutable Yu commit
+\[
+ \texttt{8c5d817589d5ce0c64b8}\allowbreak\texttt{577347da6f4b0590650c}.
+\]
+We downloaded the exact source archive and retrieved its Git tree. All $4091$ source-tree blobs were matched against their Git blob identities, with no missing, extra, or mismatched members. The internal Solution import closure consists of $4004$ local Lean modules, $9749$ local import-edge pairs, $12850$ total import-edge pairs, and $55{,}529{,}898$ source bytes. It has $967$ distinct external import names. A nested-comment and string-aware lexical scan found no source placeholder, admitted declaration, native-decision, or axiom marker in this closure. The separate challenge contains the intentional comparator placeholder. The scan is a provenance and coverage check, not a substitute for Lean.
+
+The exact mechanical-report archive from public Palomar run \cite{palomar} was independently retrieved and checked against its API digest. Run 49733752052 is marked completed/success at pipeline commit \texttt{371b10270cd842146ac1}\allowbreak\texttt{d535cfa756092da526ff}, with report status pass and author source commit as above. The receipt records $4005$ checked source files, consistent with the Solution closure plus Challenge. SHA-256 of Challenge, Solution, comparator configuration, project metadata and dependency manifest all match the source archive. The comparator checks the one theorem \texttt{PlanarUnitDistance84.sequence}, permitting only the standard axioms \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The default Lean kernel accepted and con-ron accepted $178537$ declarations (verified mode). NanoDa reached its capacity limit (worker OOM, process exit 137); the status was explicitly advisory, not a rejection. The report uses Lean 4.35.0-rc2, compiler commit \texttt{11acb17ec6b07a8f9e91}\allowbreak\texttt{73e6845197929540936b}, and Mathlib commit \texttt{065356127b1dc0016f66}\allowbreak\texttt{b7283ce0ce2c4055aa55}.
+
+The architectural distinction is important. The comparator is the small \texttt{Challenge.lean} theorem interface; \texttt{Solution.lean} is its independently registered implementation, importing the deeper tower and geometric modules. The source-graph audit checks dependency closure, while the verification receipt supplies the external kernel acceptance. The original May proof and its class-field existence theorems remain literature dependencies of the separate v0.1 reconstruction. This appendix neither reimplements those theorems nor independently checks the whole stronger formal solution. A proposed local formal wrapper would use the pinned maximum-attainment and frequent lower-bound lemmas, eventual growth of $\log\log n$, and strict real-power monotonicity for $n>1$. No wrapper has been executed.
+
+These are observed external verification records at the exact source pin, not a claim of our own fresh kernel replay. The metadata, source-closure rows and separate reproduction plan accompanying this appendix retain the exact full hashes and nine package dependency pins.
+
+\section{The critical-line input and scope of the audit}
+Yu attributes the base tower construction to a further development of Naslund's work and the geometric weighted counting step to Chen and Wang. The new degree-18 base contains two places over $2$ of residue degrees $8$ and $10$, with simultaneous ramification and residue-degree constraints. The pinned proof assembles the resulting arithmetic stages and positive margin into a sequence in the plane. We have not independently verified the tower arithmetic beyond source identities.
+
+The analytic input in \texttt{UnitDistance.BinaryTower.CriticalLine.online} is especially consequential. Its proof directly instantiates the port of OpenAI's critical-line comparison theorem using four explicit established inputs, and then identifies the completed Dedekind zeta normalization with the one used by the unit-distance estimate. In the original pinned formal source \cite{openai}, the mathematical proposition is that for every number field $K$ there exists an entire function $g$ with $g(1)\ne0$ and
+\[
+ g(s)=(s-1)\zeta_K(s)\quad(\operatorname{Re}s>1),
+\]
+such that all zeros of $g$ in the open strip $0<\operatorname{Re}s<1$ have $\operatorname{Re}s=1/2$. Thus this is a genuinely universal critical-line statement, not simply a finite numerical zeta estimate or a local zero-free region. The original Main module also states the rational-field specialization as Mathlib's RiemannHypothesis. In Yu's source, the critical-line proof is instantiated inline rather than added as a new formal axiom or imported as an unproved mathematical hypothesis.
+
+We independently matched every original upstream blob ID in Yu's third-party OpenAI source table to the nontruncated Git subtrees at commit \texttt{0a7d702ba75db81ba09d}\allowbreak\texttt{e7600adeefcd637588c1}, and all corresponding release blob IDs to the Yu archive. There are $1016$ such modules: $929$ byte-unchanged, four Lean-version compatibility edits and $83$ module-system adaptations. The critical-line local import subgraph contains $1063$ modules: $933$ OAI, $83$ CriticalPort, and $47$ UnitDistance. Exact source matches do not constitute an independent proof of the mathematical validity of the analytic theorem or an independent semantic equivalence proof of every port edit. The critical-line result is unrefereed in the reviewed sources; it would be extraordinarily strong, so a separate mathematical and formal audit remains warranted. This appendix must not be read as announcing a new proof of RH or GRH.
+
+\section{Evidence boundary and reproducibility}
+The public-safe package contains the source-blob manifest, dependency and receipt summary, and three standard-library Python scripts for recreating them using exact public archives and Git tree metadata. No original third-party source bodies, raw logs, or checker binaries are redistributed. A future independent fresh Lean replay should use the same pinned compiler and dependency set, with sufficient storage and memory; it is a separate task. The existing Palomar run took about two hours and twelve minutes and an auxiliary checker reached its capacity limit.
+
+The positive conclusion here is precise: the exact pinned formal sequence theorem and its successful external comparator receipt provide a stronger formal route to the May conjecture disproof, and the elementary implication is stated above. The original arithmetic construction, ported analytic proof, formal credit and its broader mathematical claims remain attributed to their respective authors. This appendix supplies independent source provenance and does not assert a new theorem or record on the extremal exponent. The live Tao 84a catalogue distinguishes marked from unmarked claims and lists later numerical improvements.
+
+\section*{Claims and errata policy}
+The included \texttt{CLAIMS.md} separates exact source-byte checks, externally verified comparator proof, independently written elementary deduction, and unverified extensions. The included \texttt{ERRATA.md} records scope clarifications against possible misreadings of the previous frozen reconstruction. No correction to the original May disproof or to Yu's actual sequence theorem is asserted. No new DOI, software preservation identifier, or peer-review status is assigned.
+
+\begin{thebibliography}{9}
+\bibitem{yu} Brian Yu (spiderduckpig), \emph{A lower bound of 1.048048 for the planar unit-distance exponent}, \href{https://github.com/spiderduckpig/planar-unit-distances-1048048/tree/8c5d817589d5ce0c64b8577347da6f4b0590650c}{pinned repository}, December 2026.
+\bibitem{palomar} Palomar Registry, \href{https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49733752052}{verification run 49733752052}, 16 December 2026.
+\bibitem{openai} OpenAI, \emph{ExtendedRiemannHypothesis/Main.lean}, \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean}{pinned formal source}.
+\bibitem{may} OpenAI, \emph{Planar Point Sets with Many Unit Distances}, May 20, 2026, \href{https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf}{official preprint}.
+\bibitem{catalogue} T. Tao et al., \emph{Optimization Problems, 84a: Erd\H{o}s unit distance exponent}, \href{https://teorth.github.io/optimizationproblems/constants/84a.html}{live catalogue}, consulted 26 December 2026.
+\end{thebibliography}
+\end{document}
