@@ -1,0 +1,38 @@
+{
+  "primary": {
+    "manifest_sha256": "94e1a7599af7289726e7b79cbae3f0d24d5abbe2350ac391557d7a886ab7528f",
+    "members": {
+      "paper.pdf": "95c4b1682d186eabb4c27aa47b82ffb4f8f7dc0cf34ee5ac3f54961a7450ed6a",
+      "paper.tex": "56646e659d6ce2de1078c38c7e80c4062224cef21425516c44a6fc40ec94d224",
+      "README.md": "b754eac2ae2249eeedd88936deeab0e40b210518c1b7f72f5ea94007afee136a",
+      "result.json": "eaa2c627d02139941c85ed18426eaed3a937af47492ae49461dccd2935f9a297",
+      "source-pins.json": "c18822d35e7af51886debc159c328a754969ff8c812a9b02bf9e4d037c98ebc6",
+      "tex.log": "e44291154423b59f4fc858c5e76b298924348bb52bc55cd40dcceeaa418d6463",
+      "verify.py": "d81f3f6357f4b317a6530e41ad44bf9224e0d48a2810116d93ee9ec905033e93"
+    }
+  },
+  "independent": {
+    "manifest_sha256": "3b494271992ede45add6c0b36d042d6eab70640a9009f22ce9a1f07f94831327",
+    "members": {
+      "README.md": "a5f56b68a81fe52e539f36db14c6d2190b14ed01aac2f75471044203eea8ddef",
+      "result.json": "3f0ec915e6311abe9ccaeb6d52ad24c6424077789d03031f1c9aba5eedbc6f7d",
+      "verify.py": "e4293bf58529cb2effb1577b356dd9410033f3e936bc680d1d04ab11003d40ff"
+    }
+  },
+  "editorial": {
+    "verify-primary.py": "Private predecessor/source path traversal replaced by exact source and manifest receipts; actual effective prior public numeric receipt read. Exact mathematics unchanged.",
+    "verify-independent.py": "Private primary and predecessor manifest/source traversal replaced with retained exact seals and primary public receipt; no writes from verifier. Exact mathematical checks unchanged.",
+    "source-pins.json": "Predecessor names shortened to semantic labels, preserving exact original manifest digests, counts and source identification.",
+    "omitted": "Private TeX log and external protected PDF omitted. Own proof and independent review bytes unchanged."
+  },
+  "public_sha256": {
+    "paper.tex": "56646e659d6ce2de1078c38c7e80c4062224cef21425516c44a6fc40ec94d224",
+    "paper.pdf": "95c4b1682d186eabb4c27aa47b82ffb4f8f7dc0cf34ee5ac3f54961a7450ed6a",
+    "INDEPENDENT-REVIEW.md": "a5f56b68a81fe52e539f36db14c6d2190b14ed01aac2f75471044203eea8ddef",
+    "primary-receipt.json": "eaa2c627d02139941c85ed18426eaed3a937af47492ae49461dccd2935f9a297",
+    "independent-receipt.json": "3f0ec915e6311abe9ccaeb6d52ad24c6424077789d03031f1c9aba5eedbc6f7d",
+    "source-pins.json": "e432e1f82f311e9d70cc7f14d541274d432f6ad0c156777a2e51f86cbb7fbf51",
+    "verify-primary.py": "f4256ddeaacf71a5cf81d38fb4c76e99bbf00b6ae668abaff879293e1442d8e4",
+    "verify-independent.py": "434ce327b50f8a73cf8f02d36ed40ec916973990979e4e89aba009648f524c9e"
+  }
+}

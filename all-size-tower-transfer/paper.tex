@@ -1,0 +1,84 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry}
+\geometry{margin=.9in}
+\setlength{\emergencystretch}{3em}
+\title{An explicit all-size lower bound from the May 20 unit-distance tower}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington, USA\\ORCID 0009-0006-8168-9648}
+\date{26 December 2026}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\begin{document}
+\maketitle
+\begin{abstract}
+We refine the source class-field tower to open normal subgroups of consecutive index powers of three. Every such layer meets the original arithmetic hypotheses. An explicit packing window, exact overlap lower bound, and translated-copy argument transfer the source construction from an unbounded sequence to every sufficiently large integer size, with a conservative explicit exponent $1+1.9\cdot10^{-163}$. This is an extension of one reviewed construction using cited imported number-theoretic results, not a frontier record, an exact exponent or a full Lean proof.
+\end{abstract}
+\section{Source and conventions}
+The May 20 planar unit-distance disproof, Definition 2.1, Proposition 2.2, Lemmas 2.4--2.6 and Proposition 3.8 (pp.6--9,12--14), provides the arithmetic tower and its geometric window construction. We use the independently audited effective Chebotarev and cubic genus budget of the accompanying v0.4.2 companion: $\ell=158$, $t=2001$, auxiliary prime $2027$, first $\ell$ rational primes $r_i\equiv1\pmod3$, $R_0=\prod_i r_i$. In particular there exists a cyclic cubic seed $F$, and an infinite Galois pro-$3$ extension $\mathcal L/F$ everywhere unramified, with $t$ distinct rational primes $q_b\equiv1\pmod4$ splitting completely in all finite layers. They avoid $3R_0$, and $Q=\prod_bq_b$ has the uniform bound
+\[
+ Q<2^S,\qquad S=2001\cdot310\cdot1006\cdot4052\cdot3^{315}.
+\]
+For any finite layer of degree $f$ over $\mathbb Q$, its CM extension by $i$ has
+\[
+ h(K)\le H^f,\quad H=(64/9)R_0^{4/3},\quad
+ \gamma=t\log2-\log H>0.
+\]
+These are earlier source-bound sufficient budgets, not numerical computation of the fields or the primes. We rely on the original class-field theory, Shafarevich--Koch, Golod--Shafarevich, Minkowski and effective Chebotarev results with their actual hypotheses; no independent full formalization of them is claimed. Write $\nu(N)$ for the maximum number of unordered Euclidean unit-distance pairs among $N$ distinct planar points. MSC2020: 52C10, 11R29, 11R37, 11R44.
+
+\section{Exact consecutive degrees}
+\begin{lemma}
+Every infinite pro-$p$ group $G$ has a descending chain of open subgroups $H_j$ normal in $G$, with $H_0=G$ and $[H_j:H_{j+1}]=p$ for every $j\ge0$.
+\end{lemma}
+\begin{proof}
+Suppose $H$ is open normal of finite index. It is infinite because $G$ is infinite. Choose $1\ne x\in H$. The profinite group is Hausdorff, so there is an open normal subgroup of $G$ not containing $x$. Intersect it with $H$ to get an open normal $K\subsetneq H$. Then $P=G/K$ is a finite $p$-group, and $N=H/K$ a nontrivial normal subgroup. Choose a maximal proper subgroup $N'\subsetneq N$ normal in $P$ (there are finitely many). The image $N/N'$ is a nontrivial minimal normal subgroup of the finite $p$-group $P/N'$. Conjugation by that group on $N/N'$ has orbits of power-of-$p$ size. Since its order is divisible by $p$, its fixed points number a positive multiple of $p$ (the identity is fixed). Hence there is a nontrivial fixed point, and a central element of order $p$ obtained by taking a power. Its subgroup is normal, so minimality forces the entire $N/N'$ to have order $p$. The preimage $H'$ of $N'$ is open normal in $G$ and has $[H:H']=p$. Iterate.
+\end{proof}
+Apply this to the actual infinite quotient $G=\operatorname{Gal}(\mathcal L/F)$ of the source construction. The fixed fields $L_j=\mathcal L^{H_j}$ are finite Galois over $F$, with
+\[
+ [L_j:F]=3^j,\qquad f_j=[L_j:\mathbb Q]=3^{j+1}.
+\]
+Thus we retain the original Galois requirement of property P2 rather than weakening it. Neither a trivial intersection of the chain nor exhaustiveness of the entire tower is needed. Every finite layer inherits the original unramified and complete-splitting properties; in particular the relative discriminant over $F$ is the unit ideal, so the root discriminant remains $\operatorname{rd}(F)$. All infinite embeddings are real: complexification of a real place in a finite Galois $3$-extension would create a decomposition group of order two, impossible. Thus the CM field $L_j(i)$ has degree $2f_j$ and the same uniform root-discriminant/class bound. Complete splitting of the fixed rational primes is inherited since the Frobenius classes were killed in the full infinite unramified quotient and each $q_b$ already splits over the seed $F$.
+
+\section{From degrees to every point count}
+For any $R>1/2$ let $\rho_R$ be the ratio of the overlap area of two radius-$R$ discs whose centers are one apart to the whole-disc area. The original source torus averaging identity (Lemma 2.4, prior to weakening the gain to $\gamma/2$) gives a nonempty set from degree $f$ with $n\le e^{Bf}$ where
+\[
+ B=2\log(4RQ^2),\qquad
+ \nu(n)\ge \tfrac12 n e^{g f},\qquad
+ g=\gamma+\log\rho_R .
+\]
+Indeed proposition 2.2 gives at least $e^{\gamma f}$ norm-one translations, the overlap fraction per coordinate is $\rho_R$, and integrating the torus counts gives a coset with ratio at least their product. Injection into a complex embedding and forgetting pair order cost at most two. Lemma 2.6 gives the stated packing bound. This is the original exact averaging identity, not an assumption about the distribution of optimized $n$ across layers.
+
+If $g>0$ and integer $N\ge e^{3B}$, choose the largest $j$ with $f_j\le(\log N)/B$. It exists by the threshold, and $3f_j>(\log N)/B$. The source set of size $n$ for this layer satisfies $1\le n\le N$. Place $m=\lfloor N/n\rfloor$ translated copies far enough apart to be disjoint (e.g. center separation $2R+2$ along the real axis in the projected radius-$R$ disc). Pad with any remaining distinct points. All internal unit-distance pairs are preserved; no assumption about additional pairs is needed. Since $m\ge N/(2n)$ for $N/n\ge1$,
+\begin{equation}
+ \nu(N)\ge (1/4)N e^{g f_j}
+    >(1/4)N^{1+g/(3B)}.\label{allsize}
+\end{equation}
+The factor four consists exactly of the original orientation loss two and the copy-floor loss at most two. This argument needs only the degree progression, not control of actual optimized point-count ratios.
+
+\section{An explicit conservative numerical exponent}
+For the actual $\ell=158$ budget, exact integer arithmetic gives
+\[
+ \left(\frac{729\,2^{3t}}{262144R_0^4}\right)^{10}>2^{349}.
+\]
+Since the interior quotient is $e^{3\gamma}$, we get $\gamma>(349/30)\log2$. Take $R=128$. The intersection contains the disc of radius $R-1/2$ centered halfway between the centers. Thus $\rho_R\ge(255/256)^2$, and strict Bernoulli inequality gives $(255/256)^{128}>1-128/256=1/2$. It follows that $\rho_R^{64}>1/2$ and
+\[
+ g>\left(\frac{349}{30}-\frac1{64}\right)\log2
+     =\frac{11153}{960}\log2>0.
+\]
+Using $Q<2^S$,
+\[
+ B<2(9+2S)\log2,\qquad
+ \frac{g}{3B}>\alpha:=\frac{11153}{5760(9+2S)}.
+\]
+The positive rational $\alpha$ is approximately $1.949\cdot10^{-163}$ (approximation only for orientation). Define exactly
+\[
+ \beta=\frac{19}{10^{164}},\quad\epsilon_* =\alpha-\beta>0,
+ \quad L_* =\max\left(6(9+2S),\left\lceil 2/\epsilon_*\right\rceil\right).
+\]
+The strict comparison $\epsilon_*>0$ is an integer multiplication check. For every $N\ge 2^{L_*}$ the field-size threshold holds and $N^{\epsilon_*}\ge4$. Combining this with \eqref{allsize} proves the following.
+\begin{theorem}
+For every integer $N\ge2^{L_*}$,
+\[
+                  \nu(N)\ge N^{1+19/10^{164}} .
+\]
+\end{theorem}
+This is a conservative all-size lower bound sourced from the exact same May 20 tower geometry and effective arithmetic budget, with finite constants explicit above. It does not claim the true exponent, any optimality, a better frontier construction than the separately attributed Yu sequence theorem, or mathematical priority. The new content is the consecutive normal-index argument and the explicit all-size exponent transfer; the original proof established its result on an unbounded sequence. No specific field, list of selected $q_b$, or exact $Q$ is constructed. No full Lean proof or new kernel replay is asserted.
+\end{document}

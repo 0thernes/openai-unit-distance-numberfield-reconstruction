@@ -18,3 +18,6 @@ The v0.4 statement that its numerical resource choices were conditional on unspe
 
 ## v0.4.2 additive scope clarification
 The v0.4.1 description that no numerical upper bound for Q exists in that packet remains accurate historically. Effective Chebotarev now gives one explicit upper bound, but not an evaluated actual Q or actual q list. The sufficient numerical exponent is distinct from an exact exponent and from the stronger separately replayed external Yu result. Historical papers remain byte-preserved.
+
+## v0.4.3 additive scope clarification
+Earlier v0.4.2 sequence-only scope remains accurate for that frozen packet; v0.4.3 adds the consecutive normal-degree proof and all-size transfer. The sufficient exponent here is not an exact exponent, and the independent external Yu sequence replay is not reclassified as our formal proof.

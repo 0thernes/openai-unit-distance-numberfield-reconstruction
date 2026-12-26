@@ -1,0 +1,85 @@
+{
+  "source_sha256": "62b5de8cacdfbc0f13ae1940aa81659cd233e6945b936612fbeab0ab8ab3d383",
+  "predecessor_members": 26,
+  "S": "4966740120370753016153128840666464275379541264035664154694061631146879477898942885048725322442351167549807101897300843956845465739575631840654425104342575457925040",
+  "gamma_ratio_power_strict": true,
+  "overlap_power_strict": true,
+  "alpha_num": "11153",
+  "alpha_den": "57216846186671074746084044244477668452372315361690851062075589990812051585395822035761315714535885450173777813856905722382859765319911278804338977202026469275296512640",
+  "beta_num": "19",
+  "beta_den": "100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "margin_num": "44031128833202468475629936492069217820196887699802859094630922147767218558561533313335939724715900697965971151123111366758850717065133910496186614314839193389634781",
+  "margin_den": "8940132216667355429075631913199635695683174275264195478449310936064383060218097193087705580396232101589652783415141519122321838331236137313177965187816635824265080100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "log2_threshold_field": "59600881444449036193837546087997571304554495168427969856328739573762553734787314620584703869308214010597685222767610127482145588874907582087853101252110905495100534",
+  "log2_threshold_factor4": "406082353715441751527494427015873776647339581196035532753931878157352792873984422086571823246058187549391072790273231514045403099603114787357237834085918076213996932",
+  "log2_threshold": "406082353715441751527494427015873776647339581196035532753931878157352792873984422086571823246058187549391072790273231514045403099603114787357237834085918076213996932",
+  "finite_group_controls": [
+    {
+      "group": "C3",
+      "order": 3,
+      "subgroups": 2,
+      "normal_subgroups": 2,
+      "index_controls": 1,
+      "maximal_normal_controls": 1
+    },
+    {
+      "group": "C9",
+      "order": 9,
+      "subgroups": 3,
+      "normal_subgroups": 3,
+      "index_controls": 2,
+      "maximal_normal_controls": 2
+    },
+    {
+      "group": "C27",
+      "order": 27,
+      "subgroups": 4,
+      "normal_subgroups": 4,
+      "index_controls": 3,
+      "maximal_normal_controls": 3
+    },
+    {
+      "group": "C3xC3",
+      "order": 9,
+      "subgroups": 6,
+      "normal_subgroups": 6,
+      "index_controls": 5,
+      "maximal_normal_controls": 8
+    },
+    {
+      "group": "C3^3",
+      "order": 27,
+      "subgroups": 28,
+      "normal_subgroups": 28,
+      "index_controls": 27,
+      "maximal_normal_controls": 78
+    },
+    {
+      "group": "Heisenberg27",
+      "order": 27,
+      "subgroups": 19,
+      "normal_subgroups": 7,
+      "index_controls": 6,
+      "maximal_normal_controls": 9
+    },
+    {
+      "group": "C9 semidirect C3",
+      "order": 27,
+      "subgroups": 10,
+      "normal_subgroups": 7,
+      "index_controls": 6,
+      "maximal_normal_controls": 9
+    },
+    {
+      "group": "dihedral8",
+      "order": 8,
+      "subgroups": 10,
+      "normal_subgroups": 6,
+      "index_controls": 5,
+      "maximal_normal_controls": 7
+    }
+  ],
+  "scale_boundary_controls": 400,
+  "copy_floor_controls": 45150,
+  "scope": "all sufficiently large N by imported source tower/geometry; explicit sufficient positive exponent, no actual q or field, no full Lean, no exact exponent or frontier/priority claim"
+}

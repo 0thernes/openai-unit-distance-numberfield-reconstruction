@@ -38,3 +38,8 @@ See [exact proof, source pins and review](explicit-relation-rank/README.md). All
 - Imported unconditional Kadiri--Wong Theorem 1 with discriminant exponent310; no GRH or exceptional-zero assumption. Exact cyclotomic classes, tensor-order discriminant bound, finite strict GS and exponent arithmetic independently reviewed.
 - Source-specific cubic genus rank d<=2(ell-1); exact coinvariant dimension ell-1, abelianization C3^ell and maximal abelian part M. Not actual computation of d.
 - Sufficient exponent 1+10^(-163) on unbounded sizes via original geometric theorem; no actual q list, Q, all-N assertion or new record. Written proof using imported source theorem stack, no independent full Lean.
+
+## v0.4.3 all-size transfer
+- Every infinite pro-p group has consecutive open normal index-p layers; exact source fixed fields over F have degree 3^(j+1) and preserve Galois, root discriminant, realness, complete splitting.
+- Exact source averaging plus disjoint translated copies and factor-four absorption, using prior effective Q bound and radius128, proves the explicit sufficient all-size lower exponent 1+19/10^164 at N >= 2^L* (exact rational threshold paper/results).
+- Imported source theorem stack, written independent mathematical review and exact finite controls; no actual fields or chosen prime list, full Lean, exact exponent, new frontier or priority claim.

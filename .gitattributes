@@ -5,3 +5,10 @@ explicit-relation-rank/** -text
 
 # Preserve exact reviewed effective Chebotarev proof and evidence.
 effective-chebotarev/** -text
+
+# Preserve exact reviewed all-size tower proof and evidence.
+all-size-tower-transfer/** -text
+all-size-tower-transfer/paper.tex whitespace=cr-at-eol
+all-size-tower-transfer/INDEPENDENT-REVIEW.md whitespace=cr-at-eol
+all-size-tower-transfer/primary-receipt.json whitespace=cr-at-eol
+all-size-tower-transfer/independent-receipt.json whitespace=cr-at-eol

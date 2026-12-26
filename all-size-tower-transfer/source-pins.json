@@ -1,0 +1,43 @@
+{
+  "source": {
+    "url": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf",
+    "sha256": "62b5de8cacdfbc0f13ae1940aa81659cd233e6945b936612fbeab0ab8ab3d383",
+    "pages": [
+      6,
+      7,
+      8,
+      9,
+      12,
+      13,
+      14
+    ],
+    "anchors": [
+      "Definition 2.1",
+      "Proposition 2.2",
+      "Theorem 2.3",
+      "Lemma 2.4",
+      "Lemma 2.5",
+      "Lemma 2.6",
+      "Proposition 3.8",
+      "Remark 3.9"
+    ]
+  },
+  "predecessors": {
+    "EffectiveChebotarev": {
+      "manifest": "990c1c189eb03ba8c622ac8b7144198e36d4724c8e59411ffdac7559412124b6",
+      "members": 7
+    },
+    "EffectiveChebotarev-IndependentReview": {
+      "manifest": "83c6abb93e3315f44ad695913dfefe7d539c1614d4114c00548f615885e0b1cb",
+      "members": 3
+    },
+    "ExplicitRelationRank": {
+      "manifest": "57c5a86b960f9f8036dd858d59dd11c824be82259b136d16554f7967e340e41e",
+      "members": 7
+    },
+    "TameSeedExplicitClassBudget": {
+      "manifest": "725c0b27239ad75ea520e834d1df36fe1a16820ebf5d379217ea2e83a0ccfa96",
+      "members": 9
+    }
+  }
+}
