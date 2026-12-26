@@ -1,0 +1,19 @@
+name: Exact finite evidence
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify tracked byte manifest and Lean receipt mapping
+        run: python -B verify-package.py
+      - name: Replay exact Sawin arithmetic and negative controls
+        run: python -B verify-exact.py
+      - name: Replay norm-shell diagnostic and cutoff controls
+        run: python -B verify-norm-shell.py

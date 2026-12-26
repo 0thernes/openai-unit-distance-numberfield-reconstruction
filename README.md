@@ -63,7 +63,10 @@ A stronger-in-generality no-go applies to any integral CM shell whose f complex 
 
 See paper.pdf for the complete, expanded six-page written proof reconstruction and paper.tex for source. SOURCE-MAP.md gives primary PDF SHA-256 pins and theorem interfaces, not copied manuscripts.
 
+CI runs the byte manifest and reversible receipt mapping, exact Sawin arithmetic with four negative controls, and the integer norm-shell diagnostic under Ubuntu Python 3.12. CI does not run a new Lean kernel check or prove the class-field-tower theorem; the archived arithmetic replay receipt is separately identified.
+
 From this directory:
+- py -3.12 -B verify-package.py
 - py -3.12 -B search-expanded.py (optional exploratory search; requires SymPy for prime enumeration only; intentionally not needed for verification)
 - py -3.12 -B verify-exact.py (separately written arithmetic checker logic, standard library only; no floats; regenerates internally and compares exact-certificate.json)
 - py -3.12 -B verify-norm-shell.py (standard library only; regenerates internally and compares norm-shell-tests.json).
