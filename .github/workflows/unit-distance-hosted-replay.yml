@@ -1,12 +1,6 @@
 name: Manual pinned Yu sequence replay
 on:
   workflow_dispatch:
-    inputs:
-      runner_label:
-        description: GitHub-hosted Linux x64 runner label (prefer configured larger runner; no self-hosted)
-        required: true
-        type: string
-        default: ubuntu-24.04
 permissions:
   contents: read
 concurrency:
@@ -14,17 +8,17 @@ concurrency:
   cancel-in-progress: false
 jobs:
   replay:
-    runs-on: ${{ inputs.runner_label }}
+    runs-on: ubuntu-24.04
     timeout-minutes: 355
-    env:
-      REPORT: ${{ runner.temp }}/yu-replay-report
-      SCRATCH: ${{ runner.temp }}/yu-replay-scratch
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
       - name: Pinned source and full fresh Lean verification
         shell: bash
+        env:
+          REPORT: ${{ runner.temp }}/yu-replay-report
+          SCRATCH: ${{ runner.temp }}/yu-replay-scratch
         run: timeout 330m bash hosted-replay/hosted-replay.sh
       - name: Preserve scoped receipts even on ordinary failure
         if: always()
