@@ -81,3 +81,9 @@ For the strict evidence tiers and scope corrections, see [CLAIMS](modern-formal-
 ## License and publication metadata
 
 Original materials are licensed [Apache-2.0](LICENSE) with the research owner's authorization in v0.2.0. See [RIGHTS.md](RIGHTS.md) for the precise scope and preserved third-party rights, [CITATION.cff](CITATION.cff) and [.zenodo.json](.zenodo.json) for current metadata. Existing source attribution, verification boundaries, and frozen v0.1 paper are unchanged. No DOI or software preservation identifier is asserted pending an actual issuing-service record.
+
+## v0.3.0 additive research and replay package
+
+The [sharper norm-safe cutoff theorem](norm-cutoff-sharp/cutoff.pdf) improves the earlier scoped 3/4 ceiling to log(6)/log(16) < 13/20 < 2/3. It remains a ceiling for the chosen sufficient modulus, not a universal obstacle or stronger constructive 4c result. The [manual hosted replay](hosted-replay/README.md) is source-pinned, but has **not been dispatched**; no independent full Lean replay is claimed. See [CLAIMS](CLAIMS.md), [ERRATA](ERRATA.md), and the existing frozen proof papers.
+
+Prior v0.2 DOI: [10.5281/zenodo.25645245](https://doi.org/10.5281/zenodo.25645245), exact commit `e42b7940a8392d23a10d552c7396c05d0c9ed1d8`, 36 Git files, archive SHA-256 `6248190a4a87598fab3b0013706b7d76d92e7c4dcddf146b2498c43983cbd61b`. That DOI is not assigned to v0.3; no verified v0.2 SWHID or v0.3 publication identifier is asserted. Original materials remain Apache-2.0; upstream terms and credit remain separate.

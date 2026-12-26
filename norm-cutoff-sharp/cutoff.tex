@@ -1,0 +1,52 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\title{A sharper uniform cutoff obstruction for integral CM circle shells}
+\author{Alexander Stephen Donahue}
+\address{Independent Researcher, Spokane, Washington, USA}
+\thanks{ORCID: \href{https://orcid.org/0009-0006-8168-9648}{0009-0006-8168-9648}. AI assistance from ChatGPT/Dot in reasoning, exact arithmetic checks and typesetting. No literature-priority claim.}
+\subjclass[2020]{11R04, 52C10, 11B25}
+\date{26 December 2026}
+\begin{document}
+\begin{abstract}
+We improve the previously obtained uniform $3/4$ power-loss ceiling for integral CM circle shells with a worst-case algebraic norm-safe cyclic modulus to $\log 6/\log16<13/20<2/3$. This excludes near-linear density from that particular transfer mechanism, not from all number-field constructions. It is an elementary geometric argument with separate exact integer checks, not a full Lean formalization.
+\end{abstract}
+\maketitle
+\section{Preliminaries}
+Let $K$ be a CM field of degree $2f$, and let $\sigma_1,\ldots,\sigma_f:K\hookrightarrow\mathbb C$ be one representative of each conjugate pair of embeddings. Let $D\ge1$ be an integer and $A\subset\mathcal O_K$ satisfy $|\sigma_i(a)|=D$ for all $a\in A$ and $i$. For distinct $a,b\in A$, the algebraic integer $a-b\ne0$ has nonzero integral norm. The conjugate embeddings pair exactly, giving
+\[
+  1\le |N_{K/\mathbb Q}(a-b)|=\prod_{i=1}^f |\sigma_i(a-b)|^2.
+\]
+Thus it is impossible that all the complex coordinate differences have magnitudes strictly below one. This step requires both integrality and the complete collection of conjugate-pair representatives, not an arbitrary collection of complex embeddings.
+\section{Uniform upper bound}
+\begin{theorem}
+For every such $K,D,A$ and every integer $N>(4D)^{2f}$,
+\[
+ |A|<N^{\theta_*},\qquad\theta_*=\frac{\log6}{\log16}<\frac{13}{20}<\frac23.
+\]
+In particular, if $N$ is the cyclic prime-power modulus selected by a worst-case norm-safe cutoff, injective reduction of $A$ to that modulus cannot have near-linear density. The inequality does not constrain a smaller modulus whose injectivity and progression exclusion are proved by a different argument.
+\end{theorem}
+\begin{proof}
+For $D=1$ partition the unit circle into six half-open arcs, each with angular width $\pi/3$. Two distinct points in any one arc have angular difference strictly below $\pi/3$, so their chord length is $2\sin(t/2)<2\sin(\pi/6)=1$. The same strict upper bound holds if the two points coincide. Half-open arcs include each point exactly once, including the seam at angle zero.
+
+For $D\ge2$ use $m=\lceil2\pi D\rceil$ equal half-open arcs. Their length is $2\pi D/m\le1$, and any two distinct points in the same arc have shorter along-arc separation strictly less than this length. The chord is at most that separation, hence strictly smaller than one. The classical inequality $\pi<7/2$ gives $m\le7D$ since $7D$ is integral. Apply the construction in all $f$ embedding coordinates. If two elements have the same tuple of arc labels, all the coordinate difference magnitudes are strictly below one, contradicting the integral norm bound. Therefore
+\[
+ |A|\le\begin{cases}6^f&D=1,\\(7D)^f&D\ge2.\end{cases}
+\]
+For $D=1$, the strict cutoff gives $N>16^f$, hence $|A|\le6^f<N^{\theta_*}$. For $D\ge2$, write
+\[
+ \frac{\log(7D)}{2\log(4D)}=\frac12+\frac{\log(7/4)}{2\log(4D)}
+ \le \frac{\log14}{\log64}<\frac{\log6}{\log16}.
+\]
+The last comparison is equivalent to $14^2<6^3$, since $\log64=6\log2$ and $\log16=4\log2$. Thus $|A|\le(7D)^f<((4D)^{2f})^{\theta_*}<N^{\theta_*}$. Finally $6^{10}=60{,}466{,}176<67{,}108{,}864=4^{13}$ establishes $\theta_*<13/20$ by taking logarithms, and $39<40$ gives $13/20<2/3$.
+\end{proof}
+\section{Transfer context and evidence boundary}
+The original norm-safe bridge uses a completely split rational prime $q$ and a prime $\mathfrak p\mid q$ of residue degree and ramification index one. Reduction modulo $\mathfrak p^a$ identifies the quotient with $\mathbb Z/q^a\mathbb Z$. If a norm-nonzero algebraic integer $x+z-2y$ lies in $\mathfrak p^a$, its norm is divisible by $q^a$; the triangle inequality gives its absolute norm at most $(4D)^{2f}$. Hence choosing $q^a>(4D)^{2f}$ is a sufficient exclusion condition for nonconstant modular three-term progressions on the shell. Similarly the condition ensures injectivity by the difference norm bound. This theorem sharpens the ceiling for that chosen sufficient cutoff. It does not prove such a cutoff necessary for all arithmetic constructions. In particular, it does not improve a constructive lower bound for Tao 4c, resolve Erd\H{o}s \#142, or establish a literature record. The bound $\theta_*$ is a uniform ceiling, not an assertion that any field shell attains it.
+\section*{Source and verification}
+The preceding norm-safe transfer was derived in the earlier source-bound May20 companion at commit \texttt{d354e161b4be12a982e602e6e4f88094fdc8c993}. The arithmetic certificates check only the natural-number inequalities in the logarithmic comparison. The ordinary analytic chord and integral norm proof above is not Lean-formalized. The original May20 unit-distance conjecture disproof is credited to OpenAI; it does not assert this cutoff obstruction.
+\begin{thebibliography}{9}
+\bibitem{may} OpenAI, \emph{Planar Point Sets with Many Unit Distances}, May 20, 2026. \href{https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf}{Original preprint}.
+\bibitem{prior} A. S. Donahue, \emph{The May 2026 planar unit-distance construction: audited reconstruction and norm-shell transfer}, \href{https://github.com/0thernes/openai-unit-distance-numberfield-reconstruction/tree/d354e161b4be12a982e602e6e4f88094fdc8c993}{pinned research companion}.
+\end{thebibliography}
+\end{document}

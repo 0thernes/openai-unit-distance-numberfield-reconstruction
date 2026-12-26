@@ -1,0 +1,14 @@
+{
+  "source": "CutoffArithmetic.lean",
+  "sha256": "14c9aa77020075a31ebc05e667bd2856033d7d85a7ba65251797fe4882f4059e",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "compiler_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "compile_exit": 0,
+  "axioms": {
+    "fourteen_squared_lt_six_cubed": [],
+    "six_tenth_lt_four_thirteenth": [],
+    "thirteen_twentieth_lt_two_thirds_cross": []
+  },
+  "fresh_replay": "not run",
+  "scope": "three natural-number arithmetic comparisons only; the geometric/analytic norm argument is an ordinary independent written proof"
+}

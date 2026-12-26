@@ -17,3 +17,5 @@ jobs:
         run: python -B verify-exact.py
       - name: Replay norm-shell diagnostic and cutoff controls
         run: python -B verify-norm-shell.py
+      - name: Replay sharper cutoff exact arithmetic comparisons
+        run: python -B norm-cutoff-sharp/verify.py

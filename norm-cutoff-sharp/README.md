@@ -1,0 +1,3 @@
+# Sharper CM norm-safe cutoff ceiling
+
+Independent elementary written proof improves earlier scoped uniform 3/4 bound to log(6)/log(16) < 13/20 < 2/3 for any integral CM constant-magnitude shell with all embeddings represented, whenever N>(4D)^(2f). This is a scoped sufficient-modulus no-go, not a stronger constructive bound, actual attainment, universal number-field obstruction or new 4c result. Original proof and all source attribution in cutoff.pdf/cutoff.tex. Independent standard-library exact arithmetic and three axiom-free Lean4.36.0 natural-number comparisons passed ordinary compilation; fresh kernel replay is not claimed. No novelty claim.

@@ -1,0 +1,22 @@
+{
+  "source_preflight": {
+    "source_commit": "8c5d817589d5ce0c64b8577347da6f4b0590650c",
+    "archive_sha256": "cb034610e3660121f0a6d0cacff6b48f57dec58e474f06f58842224b7e2b4661",
+    "git_tree_blobs": 4091,
+    "exact_files": {
+      "Challenge.lean": "e07929e244b3d4dbe2fdf65844314e4ef5b4e035fc9287d4e4fbefa1385674b5",
+      "Solution.lean": "31c3fd434054bd1048adfe3885a7387f66a08123bfbd74f2bc189d65ba151684",
+      "comparator.json": "e829d42655d9947952288fbb43b3f0dfda2c2479bc23d239d4b81d85286cb0e7",
+      "lake-manifest.json": "66e692fad41bf0fb95f43659f47145ca4b1aed36100d15e6d5c1f425049e7b47"
+    },
+    "challenge_header_sha256": "9d5814780814fa1631127a2bbd4008f4d540264045ff2b8b5c1ff2541e9a4389",
+    "wrapper_sha256": "3ce98ebcef4a4acf1f8d8eee961e94e37c0c917a9c58d3bd49f930e38d097735"
+  },
+  "yaml_spot_check": "pass",
+  "bash_syntax": "pass",
+  "synthetic_standard_axioms": "pass",
+  "synthetic_sorryAx": "reject",
+  "synthetic_missing_endpoint": "reject",
+  "hosted_job_launched": false,
+  "lean_executed": false
+}
